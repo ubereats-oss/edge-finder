@@ -1,6 +1,6 @@
 # Relatório de desempenho — histórico central de indicações
 
-Gerado em: 2026-11-27T19:36:49.666Z
+Gerado em: 2026-11-28T18:19:15.684Z
 
 ## Teste NFL receptions
 
@@ -27,7 +27,7 @@ Taxa prevista calibrada sempre separada por versão do método de calibração (
 | americanfootball/nfl | passYards | 20-25% | 1 | 0.0% (1 decididas) | antigo: sem dados · novo 59.0% (bruta 100.0%) (n=1) | -100.0% | —; ajustado —; mov. favor — · recorte novo: ROI -100.0%, CLV — (0/1) | calibrado | 0 |
 | americanfootball/nfl | passYards | 5-10% | 5 | 0.0% (5 decididas) | antigo 59.7% (bruta 86.6%) (n=5) · novo: sem dados | -100.0% | 0.0% (1/5 exata); ajustado —; mov. favor — | calibrado | 0 |
 | americanfootball/nfl | receptions | 0-5% | 2 | 50.0% (2 decididas) | antigo 58.8% (bruta 67.8%) (n=2) · novo: sem dados | -38.1% | -1.6% (1/2 exata); ajustado —; mov. favor — | calibrado | 0 |
-| americanfootball/nfl | receptions | 15-20% | 32 | 59.4% (32 decididas) | antigo 66.3% (bruta 83.3%) (n=25) · novo 58.0% (bruta 79.4%) (n=7) | 26.8% | 1.8% (30/32 exata); ajustado —; mov. favor 0.0% (0/27) · recorte novo: ROI -67.4%, CLV 2.74% (7/7) | calibrado | 0 |
+| americanfootball/nfl | receptions | 15-20% | 33 | 57.6% (33 decididas) | antigo 66.3% (bruta 83.3%) (n=25) · novo 57.3% (bruta 77.6%) (n=8) | 24.0% | 1.8% (30/33 exata); ajustado —; mov. favor 0.0% (0/27) · recorte novo: ROI -70.9%, CLV 2.74% (7/8) | calibrado | 0 |
 | americanfootball/nfl | receptions | 20-25% | 15 | 40.0% (15 decididas) | antigo 67.7% (bruta 85.7%) (n=14) · novo 56.4% (bruta 77.9%) (n=1) | -9.5% | 0.8% (13/15 exata); ajustado -27.6% (1/15 ajustada); mov. favor 0.0% (0/11) · recorte novo: ROI -100.0%, CLV 0.00% (1/1) | calibrado | 0 |
 | americanfootball/nfl | receptions | 25-30% | 6 | 83.3% (6 decididas) | antigo 75.1% (bruta 90.5%) (n=5) · novo 60.9% (bruta 84.1%) (n=1) | 81.4% | 3.2% (5/6 exata); ajustado —; mov. favor 0.0% (0/5) · recorte novo: ROI 185.0%, CLV 0.00% (1/1) | calibrado | 0 |
 | americanfootball/nfl | receptions | 30-35% | 6 | 50.0% (6 decididas) | antigo 80.2% (bruta 92.8%) (n=6) · novo: sem dados | 4.6% | 0.9% (5/6 exata); ajustado -51.9% (1/6 ajustada); mov. favor 0.0% (0/6) | calibrado | 0 |
@@ -59,7 +59,7 @@ Taxa prevista calibrada sempre separada por versão do método de calibração (
 | antes_primeira_captura | 3 | 0 | 0 | 0.0% | captura_expirada_sem_odd_gravada: 3 |
 | captura_inicial_pre_jit | 86 | 30 | 0 | 34.9% | captura_expirada_sem_odd_gravada: 56 |
 | jit_pre_controle_status | 27 | 12 | 1 | 48.1% | captura_expirada_sem_odd_gravada: 11; cota_api_esgotada_na_captura_pre_fix: 3 |
-| apos_fix_dependencia_be2ab14 | 179 | 136 | 22 | 88.3% | jogador_indisponivel_no_mercado: 1; linha_mudou_ate_fechamento: 2; captura_expirada_sem_odd_gravada: 18 |
+| apos_fix_dependencia_be2ab14 | 180 | 136 | 22 | 87.8% | jogador_indisponivel_no_mercado: 1; linha_mudou_ate_fechamento: 2; captura_expirada_sem_odd_gravada: 19 |
 
 ## Apostas reais
 

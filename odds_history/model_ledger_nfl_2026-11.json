@@ -223280,16 +223280,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:28.898Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223342,7 +223346,7 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223350,7 +223354,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passTDs",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passTDs|1.5|Over",
@@ -223388,14 +223399,14 @@
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
     "result": null,
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "pendente",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223403,7 +223414,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passTDs",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Bo Nix|passYards|214.5|Over",
@@ -223439,16 +223457,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:18:29.864Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Bo Nix|passYards|208.5|Over",
@@ -223484,16 +223506,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:18:30.286Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223537,16 +223563,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:18:30.706Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passYards|199.5|Over",
@@ -223591,7 +223621,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passYards|196.5|Over",
@@ -223636,7 +223673,7 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223644,7 +223681,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passYards|197.5|Over",
@@ -223689,7 +223733,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Waddle|receptionYards|45.5|Over",
@@ -223725,16 +223776,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 53,
+      "apuradoEm": "2026-11-28T18:18:31.946Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223778,16 +223833,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 53,
+      "apuradoEm": "2026-11-28T18:18:32.368Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223831,16 +223890,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 53,
+      "apuradoEm": "2026-11-28T18:18:32.791Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223884,16 +223947,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 36,
+      "apuradoEm": "2026-11-28T18:18:33.214Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -223937,16 +224004,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 36,
+      "apuradoEm": "2026-11-28T18:18:33.651Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Courtland Sutton|receptionYards|29.5|Over",
@@ -223982,16 +224053,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 4,
+      "apuradoEm": "2026-11-28T18:18:34.072Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Courtland Sutton|receptionYards|27.5|Over",
@@ -224027,16 +224102,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 4,
+      "apuradoEm": "2026-11-28T18:18:34.495Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224080,16 +224159,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 4,
+      "apuradoEm": "2026-11-28T18:18:34.918Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Germie Bernard|receptionYards|26.5|n/a",
@@ -224125,16 +224208,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 58,
+      "apuradoEm": "2026-11-28T18:18:35.397Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Germie Bernard|receptionYards|24.5|n/a",
@@ -224170,16 +224257,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 58,
+      "apuradoEm": "2026-11-28T18:18:35.817Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224223,16 +224314,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 42,
+      "apuradoEm": "2026-11-28T18:18:36.239Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224276,16 +224371,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 42,
+      "apuradoEm": "2026-11-28T18:18:36.782Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224329,16 +224428,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:37.205Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224382,16 +224485,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:37.627Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Evan Engram|receptionYards|20.5|Over",
@@ -224427,16 +224534,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:38.048Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224480,16 +224591,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:38.472Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|20.5|n/a",
@@ -224525,16 +224640,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:18:38.891Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|19.5|n/a",
@@ -224570,16 +224689,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:18:39.313Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|21.5|n/a",
@@ -224615,16 +224738,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:18:39.734Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Darnell Washington|receptionYards|18.5|Over",
@@ -224669,7 +224796,7 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224677,7 +224804,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Darnell Washington",
+      "market": "receptionYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|receptionYards|16.5|Over",
@@ -224713,16 +224847,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:40.431Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|receptionYards|15.5|Over",
@@ -224758,16 +224896,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:40.853Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224811,16 +224953,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:41.278Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Roman Wilson|receptionYards|15.5|Over",
@@ -224856,16 +225002,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 37,
+      "apuradoEm": "2026-11-28T18:18:41.700Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Roman Wilson|receptionYards|16.5|Over",
@@ -224901,16 +225051,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 37,
+      "apuradoEm": "2026-11-28T18:18:42.120Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -224954,16 +225108,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 7,
+      "apuradoEm": "2026-11-28T18:18:42.543Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225007,16 +225165,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 7,
+      "apuradoEm": "2026-11-28T18:18:42.965Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Rico Dowdle|receptionYards|9.5|Over",
@@ -225052,16 +225214,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 3,
+      "apuradoEm": "2026-11-28T18:18:43.483Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225105,16 +225271,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 3,
+      "apuradoEm": "2026-11-28T18:18:43.906Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225158,16 +225328,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:44.379Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225211,16 +225386,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:44.651Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225264,16 +225444,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:44.922Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225317,16 +225501,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:45.351Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Adam Trautman|receptionYards|4.5|Over",
@@ -225362,16 +225550,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 17,
+      "apuradoEm": "2026-11-28T18:18:45.772Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225415,16 +225607,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 5,
+      "apuradoEm": "2026-11-28T18:18:46.194Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225468,16 +225664,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 8,
+      "apuradoEm": "2026-11-28T18:18:46.636Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225521,16 +225721,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:47.058Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225574,16 +225778,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 3,
+      "apuradoEm": "2026-11-28T18:18:47.480Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225627,16 +225835,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 3,
+      "apuradoEm": "2026-11-28T18:18:47.901Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Courtland Sutton|receptions|2.5|Over",
@@ -225672,16 +225884,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:48.323Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225725,16 +225941,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:48.744Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225778,16 +225998,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:49.165Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225831,16 +226055,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:49.589Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225884,16 +226112,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 4,
+      "apuradoEm": "2026-11-28T18:18:50.011Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225939,14 +226171,14 @@
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
     "result": null,
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "pendente",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sigma_baixo",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -225954,7 +226186,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Darnell Washington",
+      "market": "receptions",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Rico Dowdle|receptions|1.5|Over",
@@ -225990,16 +226229,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:50.705Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226043,16 +226286,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:51.127Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226096,16 +226343,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:51.548Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226149,16 +226400,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:51.970Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226202,16 +226458,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:18:52.243Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226255,16 +226516,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:18:52.514Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226308,16 +226573,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 2,
+      "apuradoEm": "2026-11-28T18:18:52.937Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sigma_baixo",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226361,16 +226630,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:18:53.358Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|rushYards|69.5|n/a",
@@ -226406,16 +226679,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:18:53.780Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|rushYards|68.5|n/a",
@@ -226451,16 +226728,20 @@
     "runId": "2026-11-24T03:57:44.751Z",
     "evaluatedAt": "2026-11-24T03:57:45.115Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:18:54.201Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|rushYards|60.5|Over",
@@ -226496,16 +226777,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:18:54.624Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226549,16 +226834,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:18:55.045Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226602,16 +226891,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 71,
+      "apuradoEm": "2026-11-28T18:18:55.467Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226655,16 +226948,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 7,
+      "apuradoEm": "2026-11-28T18:18:55.887Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226708,16 +227005,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 7,
+      "apuradoEm": "2026-11-28T18:18:56.309Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226761,16 +227062,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 7,
+      "apuradoEm": "2026-11-28T18:18:56.730Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226823,7 +227128,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "J.K. Dobbins",
+      "market": "rushYards",
+      "expectedTeam": "Denver Broncos"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|J.K. Dobbins|rushYards|7.5|Over",
@@ -226868,7 +227180,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "J.K. Dobbins",
+      "market": "rushYards",
+      "expectedTeam": "Denver Broncos"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|rushYards|3.5|Over",
@@ -226906,14 +227225,21 @@
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
     "result": null,
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "pendente",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "rushYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|rushYards|0.5|Over",
@@ -226958,7 +227284,7 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -226966,7 +227292,14 @@
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "rushYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Marvin Mims Jr.|rushYards|1.5|Over",
@@ -227002,16 +227335,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-24T03:57:45.115Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": -2,
+      "apuradoEm": "2026-11-28T18:18:58.242Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOddsStatus": "expirada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
@@ -232527,16 +232864,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:19:00.549Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Bo Nix|passYards|203.5|Over",
@@ -232572,16 +232913,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:19:00.974Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Bo Nix|passYards|202.5|Over",
@@ -232617,16 +232962,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:19:01.395Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Bo Nix|passYards|201.5|Over",
@@ -232662,16 +233011,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 169,
+      "apuradoEm": "2026-11-28T18:19:01.816Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passYards|198.5|Over",
@@ -232716,7 +233069,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Aaron Rodgers|passYards|193.5|Over",
@@ -232761,7 +233121,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Aaron Rodgers",
+      "market": "passYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|DK Metcalf|receptionYards|32.5|Over",
@@ -232797,16 +233164,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 36,
+      "apuradoEm": "2026-11-28T18:19:02.789Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|26.5|n/a",
@@ -232842,16 +233213,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:03.212Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|25.5|n/a",
@@ -232887,16 +233262,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:03.636Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|24.5|n/a",
@@ -232932,16 +233311,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:04.059Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|receptionYards|27.5|n/a",
@@ -232977,16 +233360,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:04.555Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Pat Bryant|receptionYards|24.5|Over",
@@ -233022,16 +233409,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 42,
+      "apuradoEm": "2026-11-28T18:19:04.977Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Pat Bryant|receptionYards|25.5|Over",
@@ -233067,16 +233458,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 42,
+      "apuradoEm": "2026-11-28T18:19:05.399Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Courtland Sutton|receptionYards|26.5|Over",
@@ -233112,16 +233507,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 4,
+      "apuradoEm": "2026-11-28T18:19:05.821Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Germie Bernard|receptionYards|25.5|n/a",
@@ -233157,16 +233556,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 58,
+      "apuradoEm": "2026-11-28T18:19:06.242Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Pat Freiermuth|receptionYards|20.5|Over",
@@ -233202,16 +233605,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.423Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.423Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:19:06.664Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Darnell Washington|receptionYards|17.5|Over",
@@ -233256,7 +233663,14 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada",
+    "resolutionFailureReason": "jogador_nao_encontrado",
+    "resolutionFailureEvidence": {
+      "espnEventId": "401873083",
+      "player": "Darnell Washington",
+      "market": "receptionYards",
+      "expectedTeam": "Pittsburgh Steelers"
+    }
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Roman Wilson|receptionYards|18.5|Over",
@@ -233292,16 +233706,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 37,
+      "apuradoEm": "2026-11-28T18:19:07.358Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Roman Wilson|receptionYards|17.5|Over",
@@ -233337,16 +233755,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 37,
+      "apuradoEm": "2026-11-28T18:19:07.779Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|receptionYards|17.5|Over",
@@ -233382,16 +233804,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-11-28T18:19:08.203Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Adam Trautman|receptionYards|3.5|Over",
@@ -233427,16 +233853,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 17,
+      "apuradoEm": "2026-11-28T18:19:08.624Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Troy Franklin|receptionYards|3.5|Over",
@@ -233472,16 +233902,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:19:09.045Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Troy Franklin|receptionYards|4.5|Over",
@@ -233517,16 +233951,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-11-28T18:19:09.470Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|rushYards|76.5|n/a",
@@ -233562,16 +234000,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:19:09.892Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|rushYards|75.5|n/a",
@@ -233607,16 +234049,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:19:10.314Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jonah Coleman|rushYards|73.5|n/a",
@@ -233652,16 +234098,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 26,
+      "apuradoEm": "2026-11-28T18:19:10.735Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sem_stats_jogador",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|rushYards|57.5|Over",
@@ -233697,16 +234147,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:11.159Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|rushYards|56.5|Over",
@@ -233742,16 +234196,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:11.581Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Jaylen Warren|rushYards|59.5|Over",
@@ -233787,16 +234245,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 46,
+      "apuradoEm": "2026-11-28T18:19:12.005Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Rico Dowdle|rushYards|27.5|Over",
@@ -233832,16 +234294,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 71,
+      "apuradoEm": "2026-11-28T18:19:12.425Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Rico Dowdle|rushYards|25.5|Over",
@@ -233877,16 +234343,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 71,
+      "apuradoEm": "2026-11-28T18:19:12.846Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "44a3bcf5bd002583ddef2207a92dd977|Marvin Mims Jr.|rushYards|3.5|Over",
@@ -233922,16 +234392,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.424Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.424Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": -2,
+      "apuradoEm": "2026-11-28T18:19:13.268Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "6a05021bdb6bab24b9bb381ffff10f0c|Kirk Cousins|passTDs|1.5|Over",
