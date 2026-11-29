@@ -1,15 +1,15 @@
 # Relatório de desempenho — histórico central de indicações
 
-Gerado em: 2026-11-28T18:19:15.684Z
+Gerado em: 2026-11-29T18:46:23.382Z
 
 ## Teste NFL receptions
 
 Candidato único sobrando após desabilitar todos os props de NHL e NFL receptionYards por CLV ~0% (ver DISABLED_SEGMENTS em pipeline/risk_config.js). Meta de amostra: 100 indicações com CLV exato (publicadas e válidas, resolvidas ou não — CLV independe do resultado do jogo).
 
-- Indicações com CLV: **8/100**
-- CLV médio: **-3.52%**
-- IC95%: **-5.65% a -1.39%**
-- CLV médio das 8 mais recentes: **-3.52%**
+- Indicações com CLV: **9/100**
+- CLV médio: **-2.43%**
+- IC95%: **-5.28% a 0.42%**
+- CLV médio das 9 mais recentes: **-2.43%**
 - Veredito: **EM TESTE ⏳**
 
 Só inclui indicações publicadas, resolvidas e válidas para calibração (mesmo critério da calibração — NHL pré-correção da agregação de odds fica de fora, por exemplo). Push e cancelado entram no lucro/ROI mas não na taxa de acerto.

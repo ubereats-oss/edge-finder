@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:19:15.684Z",
+  "generatedAt": "2026-11-29T18:46:23.382Z",
   "rows": [
     {
       "esporte": "americanfootball/nfl",
@@ -1445,13 +1445,13 @@
     "esporte": "americanfootball/nfl",
     "market": "receptions",
     "metodo": "clv_sem_margem",
-    "n": 8,
+    "n": 9,
     "nAlvo": 100,
-    "clvMedio": -3.52,
-    "ic95Lower": -5.65,
-    "ic95Upper": -1.39,
+    "clvMedio": -2.43,
+    "ic95Lower": -5.28,
+    "ic95Upper": 0.42,
     "veredito": "em_teste",
-    "nRecentes": 8,
-    "clvMedioRecentes": -3.52
+    "nRecentes": 9,
+    "clvMedioRecentes": -2.43
   }
 }
