@@ -240467,17 +240467,17 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": 202.5,
-    "adjustedClosingOverOdds": 1.89,
-    "adjustedClosingUnderOdds": 1.89,
+    "adjustedClosingLine": 204.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.9,
     "closingLineMovement": "a_favor",
-    "lineAdjustedClv": 31.62,
-    "closingOddsLastAttemptAt": "2026-11-30T01:05:33.836Z",
+    "lineAdjustedClv": 29.21,
+    "closingOddsLastAttemptAt": "2026-11-30T01:09:34.919Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
-        "line": 202.5,
-        "price": 1.89
+        "line": 204.5,
+        "price": 1.9
       }
     ]
   },
