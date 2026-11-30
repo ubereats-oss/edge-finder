@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:46:23.382Z",
+  "generatedAt": "2026-11-30T23:29:51.829Z",
   "rows": [
     {
       "esporte": "americanfootball/nfl",
@@ -26,7 +26,7 @@
       "semClvMotivos": {},
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 88,
+      "sampleSize": 89,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -64,7 +64,7 @@
       "semClvMotivos": {},
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 88,
+      "sampleSize": 89,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -111,7 +111,7 @@
       "semClvMotivos": {},
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 88,
+      "sampleSize": 89,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -158,7 +158,7 @@
       "semClvMotivos": {},
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 88,
+      "sampleSize": 89,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -196,7 +196,7 @@
       "semClvMotivos": {},
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 894,
+      "sampleSize": 899,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -236,7 +236,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 894,
+      "sampleSize": 899,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -276,7 +276,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 894,
+      "sampleSize": 899,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": null,
@@ -319,7 +319,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 894,
+      "sampleSize": 899,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -359,7 +359,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -376,23 +376,23 @@
       "esporte": "americanfootball/nfl",
       "market": "receptions",
       "edgeBucket": "15-20%",
-      "nResolvidasValidas": 33,
-      "nBinarias": 33,
-      "winRateReal": 57.6,
-      "winRateModelo": 64.1,
-      "winRateModeloBruto": 81.9,
-      "roi": 24,
-      "clvMedio": 1.79,
-      "clvComOdd": 30,
+      "nResolvidasValidas": 34,
+      "nBinarias": 34,
+      "winRateReal": 55.9,
+      "winRateModelo": 64.4,
+      "winRateModeloBruto": 82.3,
+      "roi": 19.9,
+      "clvMedio": 2.2,
+      "clvComOdd": 31,
       "clvAjustadoMedio": null,
       "clvComLinhaAjustada": 0,
-      "clvCoberturaTotal": 30,
-      "movimentoLinhaTotal": 27,
+      "clvCoberturaTotal": 31,
+      "movimentoLinhaTotal": 28,
       "movimentoLinhaFavor": 0,
       "movimentoLinhaFavorPct": 0,
       "semClv": 3,
-      "clvCoveragePct": 90.9,
-      "clvExactCoveragePct": 90.9,
+      "clvCoveragePct": 91.2,
+      "clvExactCoveragePct": 91.2,
       "clvAdjustedCoveragePct": 0,
       "semClvMotivos": {
         "jogador_indisponivel_no_mercado": 1,
@@ -401,7 +401,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -412,14 +412,14 @@
           "winRateModeloBruto": 83.3
         },
         "novo": {
-          "n": 8,
-          "nBinarias": 8,
-          "winRateReal": 12.5,
-          "winRateModelo": 57.3,
-          "winRateModeloBruto": 77.6,
-          "roi": -70.9,
-          "clvMedio": 2.74,
-          "clvComOdd": 7
+          "n": 9,
+          "nBinarias": 9,
+          "winRateReal": 11.1,
+          "winRateModelo": 58.9,
+          "winRateModeloBruto": 79.7,
+          "roi": -75.1,
+          "clvMedio": 4.23,
+          "clvComOdd": 8
         }
       }
     },
@@ -451,7 +451,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -500,7 +500,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -549,7 +549,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -589,7 +589,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 689,
+      "sampleSize": 704,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -629,7 +629,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -669,7 +669,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -710,7 +710,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -752,7 +752,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -792,7 +792,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -832,7 +832,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -873,7 +873,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -913,7 +913,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 2760,
+      "sampleSize": 2789,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -955,7 +955,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 1536,
+      "sampleSize": 1544,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -1005,7 +1005,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 1536,
+      "sampleSize": 1544,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -1054,7 +1054,7 @@
       },
       "minSampleToCalibrate": 30,
       "segmentState": "calibrado",
-      "sampleSize": 1536,
+      "sampleSize": 1544,
       "faltamParaCalibrar": 0,
       "byMethodVersion": {
         "antigo": {
@@ -1422,10 +1422,10 @@
     },
     {
       "cohort": "apos_fix_dependencia_be2ab14",
-      "nPublicadasResolvidas": 180,
-      "clvExato": 136,
+      "nPublicadasResolvidas": 181,
+      "clvExato": 137,
       "clvAjustado": 22,
-      "clvTotal": 158,
+      "clvTotal": 159,
       "semClv": 22,
       "clvCoveragePct": 87.8,
       "semClvMotivos": {
