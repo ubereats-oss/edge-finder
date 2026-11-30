@@ -240466,7 +240466,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 203.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.9,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": 30.2,
+    "closingOddsLastAttemptAt": "2026-11-30T00:45:37.263Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 203.5,
+        "price": 1.9
+      }
+    ]
   },
   {
     "_key": "eaa993c3d62d6b5aeb6142cdd7862fd5|Fernando Mendoza|passYards|194.5|n/a",
