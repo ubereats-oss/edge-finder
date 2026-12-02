@@ -63,6 +63,9 @@ function Get-VpnProof([int]$BudgetMs = 20000, [switch]$ForDisconnect) {
   $proof = @{ Connected = $false; Disconnected = ($native.Status -eq 'Disconnected');
     Adapter = $status; Country = $native.Country; NativeStatus = $native.Status; NativeAt = $native.At;
     Service = 'TunnelBear'; ElapsedMs = $clock.ElapsedMilliseconds; Attempts = @(); WindowMs = $BudgetMs }
+  $proof.AdapterName = $adapter.Name
+  $proof.AdapterDescription = $adapter.Description
+  $proof.Protocol = if ($adapter.Name -eq 'TunnelBearWireguard') {'WireGuard'} elseif ($adapter.Description -eq 'TunnelBear Adapter V9') {'OpenVPN'} else {$native.Protocol}
   if ($ForDisconnect) {
     $proof.Error = if ($proof.Disconnected) { $null } else { "Desconexão não confirmada: adaptador=$status; TunnelBear=$($native.Status)" }
     return $proof

@@ -8,27 +8,31 @@ function parseConnectionLines(text, source = 'trace.log') {
     if (!stamp) continue;
     // Native Windows timestamps are Sao Paulo, never the Portugal exit timezone.
     const at = Date.parse(`${stamp[1].replace(' ', 'T')}.${stamp[2]}-03:00`);
-    const status = /\bstatus:\s*(\w+)/.exec(line)?.[1]
-      || /Application connection status\s+changed to:\s*(\w+)/.exec(line)?.[1];
+    const protocol = /\bconnected using WireguardV2\b/i.test(line) ? 'WireGuard' : null;
+    const status = /\bstatus:\s*(\w+)/i.exec(line)?.[1]
+      || /(?:Application connection status\s+changed to|MaintenanceService OnConnectionStatusChanged):\s*(\w+)/.exec(line)?.[1]
+      || (protocol ? 'Connected' : null);
     const country = /\bcountryCode:\s*([A-Z]{2})\b/.exec(line)?.[1];
     const destination = /\bConnecting Portugal\.\.\./.test(line);
     if (Number.isFinite(at) && (STATES.has(status) || destination))
       rows.push({ at: new Date(at).toISOString(), status: STATES.has(status) ? status : 'Connecting',
-        country: country || (destination ? 'PT' : null), source });
+        country: country || (destination ? 'PT' : null), source, ...(protocol ? { protocol } : {}) });
   }
   return rows;
 }
 function connectionState(rows, now = Date.now()) {
   const ordered = rows.filter(row => Date.parse(row.at) <= now).sort((a, b) => a.at.localeCompare(b.at));
-  let country = null, latest = null;
+  let country = null, latest = null, protocol = null;
   for (const row of ordered) {
-    if (['Disconnected', 'Error', 'Disconnecting'].includes(row.status)) country = null;
-    if (row.status === 'Connecting' && latest?.status !== 'Connecting') country = null;
+    if (['Disconnected', 'Error', 'Disconnecting'].includes(row.status)) { country = null; protocol = null; }
+    if (row.status === 'Connecting' && latest?.status !== 'Connecting') { country = null; protocol = null; }
     if (row.country) country = row.country;
+    if (row.protocol) protocol = row.protocol;
     latest = row;
   }
   return { Status: latest?.status || 'Unavailable', Country: latest?.status === 'Connected' ? country : null,
-    At: latest?.at || null, Source: latest?.source || null };
+    At: latest?.at || null, Source: latest?.source || null,
+    ...(latest?.status === 'Connected' && protocol ? { Protocol: protocol } : {}) };
 }
 function readConnection(roots, now = Date.now()) {
   const rows = [];

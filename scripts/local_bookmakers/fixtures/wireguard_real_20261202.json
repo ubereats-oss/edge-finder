@@ -1,0 +1,747 @@
+{
+  "source": "Conexão manual autorizada de Alex em 02/12/2026",
+  "proofAt": "2026-12-02T18:44:48.000Z",
+  "logs": [
+    {
+      "source": "trace_maintenance.log",
+      "text": "2026-12-02 15:44:42,160 [98] INFO  - connected using WireguardV2 in 14.8100433s"
+    },
+    {
+      "source": "trace.log",
+      "text": "2026-12-02 15:44:26,755 [1] INFO  - Connecting Portugal...\n2026-12-02 15:44:41,581 [12] INFO  - Status: Connected\n2026-12-02 15:44:51,033 [12] INFO  - Status: Disconnected\n2026-12-02 15:44:53,980 [12] INFO  - Status: Disconnected\n2026-12-02 15:44:54,423 [12] INFO  - Status: Disconnected\n2026-12-02 15:44:54,424 [12] INFO  - Status: Disconnected"
+    }
+  ],
+  "before": {
+    "at": "2026-12-02T18:44:39.4673464+00:00",
+    "adapters": [
+      {
+        "name": "Ethernet 2",
+        "description": "TunnelBear Adapter V9",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "TunnelBearWireguard",
+        "description": "WireGuard Tunnel",
+        "status": "Up",
+        "received": 236,
+        "sent": 2016
+      },
+      {
+        "name": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+        "description": "TunnelBear Adapter V9-WFP Native MAC Layer LightWeight Filter-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "Ethernet 2-QoS Packet Scheduler-0000",
+        "description": "TunnelBear Adapter V9-QoS Packet Scheduler-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+        "description": "TunnelBear Adapter V9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      }
+    ]
+  },
+  "after": {
+    "at": "2026-12-02T18:44:50.8538310+00:00",
+    "adapters": [
+      {
+        "name": "Ethernet 2",
+        "description": "TunnelBear Adapter V9",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "TunnelBearWireguard",
+        "description": "WireGuard Tunnel",
+        "status": "Up",
+        "received": 414804,
+        "sent": 865016
+      },
+      {
+        "name": "Ethernet 2-WFP Native MAC Layer LightWeight Filter-0000",
+        "description": "TunnelBear Adapter V9-WFP Native MAC Layer LightWeight Filter-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "Ethernet 2-QoS Packet Scheduler-0000",
+        "description": "TunnelBear Adapter V9-QoS Packet Scheduler-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      },
+      {
+        "name": "Ethernet 2-WFP 802.3 MAC Layer LightWeight Filter-0000",
+        "description": "TunnelBear Adapter V9-WFP 802.3 MAC Layer LightWeight Filter-0000",
+        "status": "Down",
+        "received": 2301036191,
+        "sent": 733899024
+      }
+    ]
+  },
+  "failures": [
+    {
+      "at": "2026-12-01T11:50:12.263Z",
+      "stateLines": [
+        "2026-12-01T11:51:15.762Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:16.998Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:18.233Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:19.466Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:20.725Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:21.998Z TUN/TAP: aguardando interface",
+        "2026-12-01T11:51:22.856Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-01T11:51:22.856Z status:estado não reconhecido",
+        "2026-12-01T11:51:22.857Z status:Disconnected",
+        "2026-12-01T11:51:22.857Z status:Error",
+        "2026-12-01T11:51:22.861Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-01T11:51:22.863Z status:Error",
+        "2026-12-01T11:51:22.864Z status:Disconnected",
+        "2026-12-01T11:51:22.865Z status:Error",
+        "2026-12-01T11:51:22.866Z IsOn:True",
+        "2026-12-01T11:51:22.870Z status:Disconnected",
+        "2026-12-01T11:51:22.871Z IsOn:True",
+        "2026-12-01T11:51:22.874Z IsOn:False",
+        "2026-12-01T11:51:22.911Z status:Disconnected",
+        "2026-12-01T11:51:23.325Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T10:52:45.914Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:50:57.064Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:51:01.640Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:51:01.640Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:51:01.640Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:51:01.640Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-01T11:50:57.064Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T11:51:23.325Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T00:50:17.572Z",
+      "stateLines": [
+        "2026-12-02T00:51:22.071Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:23.249Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:24.440Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:25.738Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:26.977Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:28.212Z TUN/TAP: aguardando interface",
+        "2026-12-02T00:51:28.710Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T00:51:28.710Z status:estado não reconhecido",
+        "2026-12-02T00:51:28.711Z status:Disconnected",
+        "2026-12-02T00:51:28.715Z status:Error",
+        "2026-12-02T00:51:28.717Z status:Error",
+        "2026-12-02T00:51:28.717Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T00:51:28.721Z status:Disconnected",
+        "2026-12-02T00:51:28.739Z status:Error",
+        "2026-12-02T00:51:28.747Z status:Disconnected",
+        "2026-12-02T00:51:28.752Z IsOn:True",
+        "2026-12-02T00:51:28.757Z status:Disconnected",
+        "2026-12-02T00:51:28.766Z IsOn:True",
+        "2026-12-02T00:51:28.769Z IsOn:False",
+        "2026-12-02T00:51:29.300Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-01T23:52:33.628Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T00:51:03.200Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T00:51:07.988Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T00:51:07.988Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T00:51:07.988Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T00:51:07.988Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T01:50:08.575Z",
+      "stateLines": [
+        "2026-12-02T01:51:04.728Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:05.792Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:06.852Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:07.909Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:09.182Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:10.453Z TUN/TAP: aguardando interface",
+        "2026-12-02T01:51:12.661Z status:Disconnected",
+        "2026-12-02T01:51:12.661Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T01:51:12.661Z status:estado não reconhecido",
+        "2026-12-02T01:51:12.662Z status:Error",
+        "2026-12-02T01:51:12.667Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T01:51:12.668Z status:Error",
+        "2026-12-02T01:51:12.670Z status:Disconnected",
+        "2026-12-02T01:51:12.672Z status:Error",
+        "2026-12-02T01:51:12.673Z IsOn:True",
+        "2026-12-02T01:51:12.679Z status:Disconnected",
+        "2026-12-02T01:51:12.680Z IsOn:True",
+        "2026-12-02T01:51:12.683Z IsOn:False",
+        "2026-12-02T01:51:12.702Z status:Disconnected",
+        "2026-12-02T01:51:13.230Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T00:51:29.300Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:46.456Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:51.038Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:51.038Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:51.038Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:51.038Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T01:50:51.038Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T02:50:09.539Z",
+      "stateLines": [
+        "2026-12-02T02:51:05.811Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:07.031Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:08.236Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:09.447Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:10.580Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:11.718Z TUN/TAP: aguardando interface",
+        "2026-12-02T02:51:13.053Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T02:51:13.054Z status:Disconnected",
+        "2026-12-02T02:51:13.054Z status:Error",
+        "2026-12-02T02:51:13.054Z status:estado não reconhecido",
+        "2026-12-02T02:51:13.057Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T02:51:13.058Z status:Error",
+        "2026-12-02T02:51:13.059Z status:Disconnected",
+        "2026-12-02T02:51:13.063Z IsOn:True",
+        "2026-12-02T02:51:13.063Z status:Error",
+        "2026-12-02T02:51:13.066Z status:Disconnected",
+        "2026-12-02T02:51:13.067Z IsOn:True",
+        "2026-12-02T02:51:13.073Z IsOn:False",
+        "2026-12-02T02:51:13.119Z status:Disconnected",
+        "2026-12-02T02:51:13.628Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T01:51:13.230Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:47.219Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:51.835Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:51.835Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:51.835Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:51.835Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T02:50:51.835Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T02:51:13.628Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T04:50:20.157Z",
+      "stateLines": [
+        "2026-12-02T04:51:32.171Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:33.393Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:34.615Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:35.691Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:36.760Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:37.830Z TUN/TAP: aguardando interface",
+        "2026-12-02T04:51:39.128Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T04:51:39.129Z status:Disconnected",
+        "2026-12-02T04:51:39.129Z status:estado não reconhecido",
+        "2026-12-02T04:51:39.131Z status:Error",
+        "2026-12-02T04:51:39.134Z status:Error",
+        "2026-12-02T04:51:39.134Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T04:51:39.136Z status:Disconnected",
+        "2026-12-02T04:51:39.140Z IsOn:True",
+        "2026-12-02T04:51:39.140Z status:Error",
+        "2026-12-02T04:51:39.142Z status:Disconnected",
+        "2026-12-02T04:51:39.144Z IsOn:True",
+        "2026-12-02T04:51:39.152Z IsOn:False",
+        "2026-12-02T04:51:39.172Z status:Disconnected",
+        "2026-12-02T04:51:39.649Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T03:51:39.169Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:12.625Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:17.597Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:17.597Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:17.597Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:17.597Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T04:51:17.597Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T05:50:10.080Z",
+      "stateLines": [
+        "2026-12-02T05:51:11.205Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:12.248Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:13.286Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:14.409Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:15.528Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:16.644Z TUN/TAP: aguardando interface",
+        "2026-12-02T05:51:18.276Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T05:51:18.276Z status:estado não reconhecido",
+        "2026-12-02T05:51:18.277Z status:Disconnected",
+        "2026-12-02T05:51:18.277Z status:Error",
+        "2026-12-02T05:51:18.281Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T05:51:18.282Z status:Error",
+        "2026-12-02T05:51:18.284Z status:Disconnected",
+        "2026-12-02T05:51:18.285Z status:Error",
+        "2026-12-02T05:51:18.286Z IsOn:True",
+        "2026-12-02T05:51:18.310Z status:Disconnected",
+        "2026-12-02T05:51:18.311Z status:Disconnected",
+        "2026-12-02T05:51:18.316Z IsOn:True",
+        "2026-12-02T05:51:18.320Z IsOn:False",
+        "2026-12-02T05:51:18.631Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T04:51:39.649Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:52.216Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:56.598Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:56.598Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:56.598Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:56.598Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T05:50:56.598Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    },
+    {
+      "at": "2026-12-02T06:50:10.598Z",
+      "stateLines": [
+        "2026-12-02T06:51:09.082Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:10.303Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:11.530Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:12.731Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:13.929Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:15.137Z TUN/TAP: aguardando interface",
+        "2026-12-02T06:51:16.288Z status:Disconnected",
+        "2026-12-02T06:51:16.288Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T06:51:16.288Z status:estado não reconhecido",
+        "2026-12-02T06:51:16.289Z status:Error",
+        "2026-12-02T06:51:16.293Z status:Error, responseResult:VpnConnectionFailed",
+        "2026-12-02T06:51:16.296Z status:Disconnected",
+        "2026-12-02T06:51:16.296Z status:Error",
+        "2026-12-02T06:51:16.303Z IsOn:True",
+        "2026-12-02T06:51:16.303Z status:Disconnected",
+        "2026-12-02T06:51:16.315Z status:Error",
+        "2026-12-02T06:51:16.316Z IsOn:True",
+        "2026-12-02T06:51:16.317Z IsOn:False",
+        "2026-12-02T06:51:16.322Z status:Disconnected",
+        "2026-12-02T06:51:16.807Z status:Disconnected, responseResult:VpnConnectionFailed"
+      ],
+      "checks": [
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T05:51:18.631Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T06:50:50.651Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T06:50:54.897Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T06:50:54.897Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T06:50:54.897Z"
+        },
+        {
+          "Status": "Connecting",
+          "Country": null,
+          "At": "2026-12-02T06:50:54.897Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        },
+        {
+          "Status": "Disconnected",
+          "Country": null,
+          "At": "2026-12-02T06:51:16.807Z"
+        }
+      ],
+      "expected": "VpnConnectionFailed"
+    }
+  ]
+}

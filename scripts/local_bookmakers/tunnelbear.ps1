@@ -8,14 +8,13 @@
 
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+. (Join-Path $PSScriptRoot 'vpn_adapter.ps1')
 if ($Action -notin @('state', 'library')) {
   . (Join-Path $PSScriptRoot 'real_resource_lock.ps1')
   Enter-LocalResourceLock $PSCommandPath @($Action, '-StableSeconds', "$StableSeconds")
 }
 if ($Action -eq 'state') {
-  $vpnAdapter = [System.Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces() |
-    Where-Object { $_.Description -eq 'TunnelBear Adapter V9' } | Select-Object -First 1
-  if (-not $vpnAdapter) { [Console]::Error.WriteLine('Adaptador VPN não encontrado.'); exit 1 }
+  $vpnAdapter = Get-VpnAdapter
   . (Join-Path $PSScriptRoot 'tunnelbear_installation.ps1')
   $native = $null
   try {
@@ -23,8 +22,9 @@ if ($Action -eq 'state') {
     $nativeJson = & 'C:\Program Files\nodejs\node.exe' (Join-Path $PSScriptRoot 'tunnelbear_native.cjs') $nativeFolder
     if ($LASTEXITCODE -eq 0) { $native = $nativeJson | ConvertFrom-Json }
   } catch {}
-  [pscustomobject]@{ action = 'state'; status = $vpnAdapter.OperationalStatus.ToString();
+  [pscustomobject]@{ action = 'state'; status = $(if ($vpnAdapter) {$vpnAdapter.OperationalStatus.ToString()} else {'NotFound'});
     nativeStatus = $native.Status; nativeCountry = $native.Country;
+    protocol = $native.Protocol; adapterName = $vpnAdapter.Name; adapterDescription = $vpnAdapter.Description;
     description = 'Estado da conexão VPN; consulta sem alteração' } | ConvertTo-Json -Compress
   exit 0
 }
@@ -89,12 +89,6 @@ function Wait-TunnelBearStatus([string]$Expected, [int]$TimeoutSeconds = 90) {
   throw "TunnelBear não atingiu o estado '$Expected'; estado observado: '$($state.Status)'."
 }
 
-function Get-VpnAdapter {
-  return [System.Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces() |
-    Where-Object { $_.Description -eq 'TunnelBear Adapter V9' } |
-    Select-Object -First 1
-}
-
 . (Join-Path $PSScriptRoot 'vpn_proof.ps1')
 
 function Get-TunnelBearSwitch {
@@ -117,6 +111,7 @@ function Wait-VpnProof([bool]$Expected, [int]$TimeoutSeconds) {
     $at = [DateTime]::UtcNow
     $proof = Get-VpnProof -ForDisconnect:(-not $Expected)
     $check = [pscustomobject]@{ at = $at.ToString('o'); adapter = $proof.Adapter;
+      protocol = $proof.Protocol; adapterName = $proof.AdapterName; adapterDescription = $proof.AdapterDescription;
       country = $proof.Country; service = $proof.Service; nativeStatus = $proof.NativeStatus; nativeAt = $proof.NativeAt;
       connected = $proof.Connected; error = $proof.Error; elapsedMs = $proof.ElapsedMs;
       attempts = $proof.Attempts; windowMs = $proof.WindowMs }
@@ -211,6 +206,7 @@ try {
       $proof = Get-VpnProof
       if (-not $proof.Connected) { throw 'Conexão portuguesa preexistente sem confirmação; interface preservada.' }
       [pscustomobject]@{ action = 'connect'; status = 'connected'; country = 'PT'; adapter = $proof.Adapter;
+        protocol = $proof.Protocol; adapterName = $proof.AdapterName; adapterDescription = $proof.AdapterDescription;
         nativeStatus = $proof.NativeStatus; connectedByCycle = $false; vpnStartedAt = (Get-Date -Format o);
         programPreserved = $true; checks = @() } | ConvertTo-Json -Compress
       exit 0
@@ -225,6 +221,7 @@ try {
     $prepared = Prepare-TunnelBearWindow
     $proof = $prepared.Initial
     $initialCheck = [pscustomobject]@{ at = [DateTime]::UtcNow.ToString('o'); adapter = $proof.Adapter;
+      protocol = $proof.Protocol; adapterName = $proof.AdapterName; adapterDescription = $proof.AdapterDescription;
       country = $proof.Country; service = $proof.Service; nativeStatus = $proof.NativeStatus; nativeAt = $proof.NativeAt;
       connected = $proof.Connected; error = $proof.Error; elapsedMs = $proof.ElapsedMs;
       attempts = $proof.Attempts; windowMs = $proof.WindowMs }
@@ -236,6 +233,7 @@ try {
     Write-ConnectionAttempt 1 'connected' "Adaptador=$($proof.Adapter), país=$($proof.Country)."
     [pscustomobject]@{ action = 'connect'; status = 'connected'; country = 'PT';
       adapter = $proof.Adapter; source = $proof.Service; nativeStatus = $proof.NativeStatus; attempt = 1;
+      protocol = $proof.Protocol; adapterName = $proof.AdapterName; adapterDescription = $proof.AdapterDescription;
       vpnStartedAt = $vpnStartedAt; connectedByCycle = $connection.ConnectedByCycle;
       programClosedBefore = $programClosed; checks = $checks } | ConvertTo-Json -Depth 6 -Compress
   } elseif ($Action -eq 'disconnect') {

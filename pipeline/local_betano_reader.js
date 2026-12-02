@@ -69,7 +69,8 @@ function physicalNetworkBytes() {
 }
 
 function vpnNetworkBytes() {
-  const script = "$adapter = [System.Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces() | Where-Object { $_.Description -eq 'TunnelBear Adapter V9' } | Select-Object -First 1; if (-not $adapter) { throw 'Adaptador TunnelBear não encontrado.' }; $stats = $adapter.GetIPv4Statistics(); [pscustomobject]@{ receivedBytes = [double]$stats.BytesReceived; sentBytes = [double]$stats.BytesSent } | ConvertTo-Json -Compress";
+  const adapterScript = path.join(__dirname, '../scripts/local_bookmakers/vpn_adapter.ps1').replace(/'/g, "''");
+  const script = `. '${adapterScript}'; Get-TunnelBearVpnBytes | ConvertTo-Json -Compress`;
   const result = require('node:child_process').spawnSync('powershell.exe', ['-NoProfile', '-Command', script],
     { encoding: 'utf8', windowsHide: true, timeout: 20000 });
   if (result.status !== 0) return null;
