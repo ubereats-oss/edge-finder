@@ -33,16 +33,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 2,
+      "apuradoEm": "2026-12-02T08:06:00.717Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Baker Mayfield|passTDs|1.5|Over",
@@ -78,16 +82,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-12-02T08:06:01.186Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bryce Young|passYards|234.5|Over",
@@ -123,16 +131,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 304,
+      "apuradoEm": "2026-12-02T08:06:01.673Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bryce Young|passYards|235.5|Over",
@@ -168,16 +180,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 304,
+      "apuradoEm": "2026-12-02T08:06:02.144Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Baker Mayfield|passYards|200.5|Over",
@@ -213,16 +229,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 323,
+      "apuradoEm": "2026-12-02T08:06:02.612Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Baker Mayfield|passYards|203.5|Over",
@@ -258,16 +278,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 323,
+      "apuradoEm": "2026-12-02T08:06:03.121Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tetairoa McMillan|receptionYards|54.5|Over",
@@ -303,16 +327,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 77,
+      "apuradoEm": "2026-12-02T08:06:03.599Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tetairoa McMillan|receptionYards|56.5|Over",
@@ -348,16 +376,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 77,
+      "apuradoEm": "2026-12-02T08:06:04.096Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Jalen Coker|receptionYards|41.5|Over",
@@ -393,16 +425,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 162,
+      "apuradoEm": "2026-12-02T08:06:04.569Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Jalen Coker|receptionYards|42.5|Over",
@@ -438,16 +474,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 162,
+      "apuradoEm": "2026-12-02T08:06:05.040Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Emeka Egbuka|receptionYards|37.5|Over",
@@ -483,16 +523,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 74,
+      "apuradoEm": "2026-12-02T08:06:05.528Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Darren Waller|receptionYards|27.5|Over",
@@ -528,16 +572,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 14,
+      "apuradoEm": "2026-12-02T08:06:05.999Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Darren Waller|receptionYards|26.5|Over",
@@ -573,16 +621,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 14,
+      "apuradoEm": "2026-12-02T08:06:06.474Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Cade Otton|receptionYards|26.5|Over",
@@ -618,16 +670,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 60,
+      "apuradoEm": "2026-12-02T08:06:06.945Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Cade Otton|receptionYards|28.5|Over",
@@ -663,16 +719,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 60,
+      "apuradoEm": "2026-12-02T08:06:07.419Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Ted Hurst III|receptionYards|25.5|Over",
@@ -708,16 +768,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 46,
+      "apuradoEm": "2026-12-02T08:06:07.888Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Ted Hurst III|receptionYards|23.5|Over",
@@ -753,16 +817,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 46,
+      "apuradoEm": "2026-12-02T08:06:08.359Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chris Godwin|receptionYards|23.5|Over",
@@ -798,16 +866,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 39,
+      "apuradoEm": "2026-12-02T08:06:08.829Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chris Godwin|receptionYards|22.5|Over",
@@ -843,16 +915,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 39,
+      "apuradoEm": "2026-12-02T08:06:09.305Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tommy Tremble|receptionYards|19.5|Over",
@@ -888,16 +964,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:09.789Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tommy Tremble|receptionYards|18.5|Over",
@@ -933,16 +1013,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:10.273Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chuba Hubbard|receptionYards|18.5|Over",
@@ -978,16 +1062,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 22,
+      "apuradoEm": "2026-12-02T08:06:10.760Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bucky Irving|receptionYards|18.5|Over",
@@ -1023,16 +1111,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 13,
+      "apuradoEm": "2026-12-02T08:06:11.228Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bucky Irving|receptionYards|16.5|Over",
@@ -1068,16 +1160,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 13,
+      "apuradoEm": "2026-12-02T08:06:11.725Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tez Johnson|receptionYards|15.5|Over",
@@ -1113,16 +1209,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 23,
+      "apuradoEm": "2026-12-02T08:06:12.202Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tez Johnson|receptionYards|16.5|Over",
@@ -1158,16 +1258,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 23,
+      "apuradoEm": "2026-12-02T08:06:12.674Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Kenny Gainwell|receptionYards|15.5|Over",
@@ -1203,16 +1307,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 23,
+      "apuradoEm": "2026-12-02T08:06:13.151Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Mitchell Evans|receptionYards|10.5|Over",
@@ -1248,16 +1356,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 19,
+      "apuradoEm": "2026-12-02T08:06:13.662Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|John Metchie III|receptionYards|9.5|Over",
@@ -1293,16 +1405,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:14.134Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|John Metchie III|receptionYards|10.5|Over",
@@ -1338,16 +1454,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:14.632Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tetairoa McMillan|receptions|4.5|Over",
@@ -1383,16 +1503,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 6,
+      "apuradoEm": "2026-12-02T08:06:15.109Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Emeka Egbuka|receptions|3.5|Over",
@@ -1428,16 +1552,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 7,
+      "apuradoEm": "2026-12-02T08:06:15.601Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Jalen Coker|receptions|3.5|Over",
@@ -1473,16 +1601,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 6,
+      "apuradoEm": "2026-12-02T08:06:16.096Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Cade Otton|receptions|2.5|Over",
@@ -1518,16 +1650,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:16.581Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bucky Irving|receptions|2.5|Over",
@@ -1563,16 +1699,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 2,
+      "apuradoEm": "2026-12-02T08:06:17.058Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bucky Irving|receptions|3.5|Under",
@@ -1608,16 +1748,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 2,
+      "apuradoEm": "2026-12-02T08:06:17.528Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chris Godwin|receptions|2.5|Over",
@@ -1653,16 +1797,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 5,
+      "apuradoEm": "2026-12-02T08:06:18.017Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chuba Hubbard|receptions|2.5|Over",
@@ -1698,16 +1846,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 4,
+      "apuradoEm": "2026-12-02T08:06:18.484Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Darren Waller|receptions|2.5|Over",
@@ -1743,16 +1895,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-12-02T08:06:18.949Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tommy Tremble|receptions|2.5|Over",
@@ -1788,16 +1944,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-12-02T08:06:19.424Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Kenny Gainwell|receptions|2.5|Over",
@@ -1833,16 +1993,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 4,
+      "apuradoEm": "2026-12-02T08:06:19.892Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Ted Hurst III|receptions|2.5|n/a",
@@ -1878,16 +2042,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 3,
+      "apuradoEm": "2026-12-02T08:06:20.386Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sigma_baixo",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Ted Hurst III|receptions|1.5|n/a",
@@ -1923,16 +2091,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 3,
+      "apuradoEm": "2026-12-02T08:06:20.860Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sigma_baixo",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Tez Johnson|receptions|1.5|n/a",
@@ -1968,16 +2140,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 1,
+      "apuradoEm": "2026-12-02T08:06:21.331Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "sigma_baixo",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Mitchell Evans|receptions|1.5|Over",
@@ -2013,16 +2189,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 3,
+      "apuradoEm": "2026-12-02T08:06:21.797Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|John Metchie III|receptions|1.5|Over",
@@ -2058,16 +2238,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 1,
+      "apuradoEm": "2026-12-02T08:06:22.266Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bucky Irving|rushYards|81.5|Under",
@@ -2103,16 +2287,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 144,
+      "apuradoEm": "2026-12-02T08:06:22.736Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "pendente",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chuba Hubbard|rushYards|64.5|Over",
@@ -2148,16 +2336,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 198,
+      "apuradoEm": "2026-12-02T08:06:23.203Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Chuba Hubbard|rushYards|66.5|Over",
@@ -2193,16 +2385,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 198,
+      "apuradoEm": "2026-12-02T08:06:23.683Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Kenny Gainwell|rushYards|22.5|Over",
@@ -2238,16 +2434,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-12-02T08:06:24.160Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Baker Mayfield|rushYards|15.5|Over",
@@ -2283,16 +2484,20 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "ganhou",
+      "valorReal": 20,
+      "apuradoEm": "2026-12-02T08:06:24.491Z"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "2cdaecba7c0bff9b58a48a82e6ee17a7|Bryce Young|rushYards|5.5|Over",
@@ -2328,16 +2533,21 @@
     "runId": "2026-11-25T02:20:24.860Z",
     "evaluatedAt": "2026-11-25T02:20:25.425Z",
     "firstEvaluatedAt": "2026-11-25T02:20:25.425Z",
-    "result": null,
+    "result": {
+      "status": "perdeu",
+      "valorReal": 0,
+      "apuradoEm": "2026-12-02T08:06:24.966Z",
+      "motivo": "estatistica_zerada_no_boxscore"
+    },
     "resolutionAttempts": 0,
-    "resolutionStatus": "nao_apuravel",
+    "resolutionStatus": "resolvido",
     "source": "model",
     "hasModelProb": false,
     "validForCalibration": false,
     "invalidReason": "margem_insuficiente",
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "expirada"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Patrick Mahomes|passTDs|1.5|Over",
