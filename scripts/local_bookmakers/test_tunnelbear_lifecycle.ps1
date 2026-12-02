@@ -45,8 +45,12 @@ foreach ($mode in @('closed', 'minimized', 'open')) {
   $script:passed++
 }
 Reset-Scenario 'open' $true
-$result = Connect-TunnelBearPrepared (Prepare-TunnelBearWindow)
+$result = Connect-TunnelBearPrepared (Prepare-TunnelBearWindow) -BeforeToggle { throw 'Conexão do Alex dispensava qualquer clique' }
 Assert ($result.Proof.Connected -and -not $result.ConnectedByCycle -and $script:clicks -eq 0) 'User connection must be reused and preserved'
+$script:passed++
+Reset-Scenario 'open'
+$result = Connect-TunnelBearPrepared (Prepare-TunnelBearWindow) -BeforeToggle { @{ reason = 'microfone em uso' } }
+Assert ($result.Skipped.reason -and $script:clicks -eq 0 -and -not $script:CycleOwnsVpn) 'A meeting started during preparation must prevent the toggle'
 $script:passed++
 Reset-Scenario 'auto'
 $result = Connect-TunnelBearPrepared (Prepare-TunnelBearWindow)

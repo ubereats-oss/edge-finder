@@ -281,10 +281,10 @@ function Prepare-TunnelBearWindow([switch]$ForDisconnect) {
     ($initial.Adapter -eq 'Down' -and $initial.NativeStatus -ne 'Connected')
   $script:CycleOwnsVpn = $initiallyDisconnected -and ($proof.Connected -or
     $state.Switch.Current.ToggleState -eq [System.Windows.Automation.ToggleState]::On)
-  return @{ Initial = $initial; Proof = $proof; State = $state; ConnectedByCycle = $script:CycleOwnsVpn }
+  return @{ Initial = $initial; Proof = $proof; State = $state; ConnectedByCycle = $script:CycleOwnsVpn; OpenedHere = $openedHere }
 }
 
-function Connect-TunnelBearPrepared($Prepared) {
+function Connect-TunnelBearPrepared($Prepared, [scriptblock]$BeforeToggle) {
   $proof = Get-VpnProof
   if (-not $proof.Connected) {
     if ($proof.NativeStatus -eq 'Connected') {
@@ -304,6 +304,10 @@ function Connect-TunnelBearPrepared($Prepared) {
       }
       if ($state.Switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) {
         throw 'Interruptor não está desligado; nenhum clique autorizado.'
+      }
+      if ($BeforeToggle) {
+        $meeting = & $BeforeToggle
+        if ($meeting.reason) { return @{ Skipped = $meeting } }
       }
       $script:CycleOwnsVpn = $true
       $script:VpnAttemptSince = [DateTimeOffset]::UtcNow

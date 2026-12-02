@@ -1,6 +1,6 @@
 ﻿param(
   [Parameter(Mandatory = $true)]
-  [ValidateSet('connect', 'disconnect', 'meter', 'meter-once', 'state', 'prepare', 'minimize', 'library', 'recover', 'program-check', 'program-close', 'program-close-owned')]
+  [ValidateSet('connect', 'disconnect', 'meter', 'meter-once', 'state', 'prepare', 'minimize', 'library', 'recover', 'program-check', 'program-close', 'program-close-owned', 'activity-check')]
   [string]$Action,
   [ValidateRange(5, 90)]
   [int]$StableSeconds = 90
@@ -9,6 +9,11 @@
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 . (Join-Path $PSScriptRoot 'vpn_adapter.ps1')
+. (Join-Path $PSScriptRoot 'meeting_protection.ps1')
+if ($Action -eq 'activity-check') {
+  Get-MeetingProtection | ConvertTo-Json -Compress
+  exit 0
+}
 if ($Action -notin @('state', 'library')) {
   . (Join-Path $PSScriptRoot 'real_resource_lock.ps1')
   Enter-LocalResourceLock $PSCommandPath @($Action, '-StableSeconds', "$StableSeconds")
@@ -165,6 +170,25 @@ function Write-ConnectionAttempt([int]$Attempt, [string]$Status, [string]$Detail
   Write-LocalSafeLog $env:EDGE_TUNNEL_ATTEMPT_LOG ($record | ConvertTo-Json -Compress)
 }
 
+function Get-ConnectMeetingProtection {
+  $state = Get-MeetingProtection
+  if ($state.reason -or $state.readErrors.Count) {
+    Write-ConnectionAttempt 1 'meeting_protection' ($state | ConvertTo-Json -Compress)
+  }
+  return $state
+}
+
+function Get-OwnedDisconnectWait {
+  if ($null -eq $script:OwnedDisconnectWait) {
+    $limit = if ($env:EDGE_MEETING_WAIT_DONE -eq '1') { 0 } else { 1200 }
+    $script:OwnedDisconnectWait = Wait-MeetingProtection -LimitSeconds $limit
+    if ($script:OwnedDisconnectWait.reason -or $script:OwnedDisconnectWait.readErrors.Count) {
+      Write-ConnectionAttempt 1 'meeting_disconnect_wait' ($script:OwnedDisconnectWait | ConvertTo-Json -Compress)
+    }
+  }
+  return $script:OwnedDisconnectWait
+}
+
 if ($Action -eq 'library') { return }
 Remove-ExpiredTunnelBearEvidence
 try {
@@ -182,6 +206,12 @@ try {
   } elseif ($Action -eq 'program-close') {
     Stop-TunnelBearProgram 'EdgeFinderCollection' | ConvertTo-Json -Compress
   } elseif ($Action -eq 'recover') {
+    $meeting = Get-ConnectMeetingProtection
+    if ($meeting.reason) {
+      [pscustomobject]@{ action = 'connect'; status = 'skipped'; connectedByCycle = $false;
+        meetingProtection = $meeting } | ConvertTo-Json -Depth 5 -Compress
+      exit 0
+    }
     Restart-UnresponsiveTunnelBear (Get-VpnProof -ForDisconnect) -Forced
     [pscustomobject]@{ action = 'recover'; adapter = (Get-VpnProof).Adapter } | ConvertTo-Json -Compress
   } elseif ($Action -eq 'prepare') {
@@ -202,6 +232,12 @@ try {
     [pscustomobject]@{ action = $Action; remainingMB = [int]($reading -replace '\D', '') } | ConvertTo-Json -Compress
   } elseif ($Action -eq 'connect') {
     $programDecision = Assert-TunnelBearProgramAvailable
+    $meeting = Get-ConnectMeetingProtection
+    if ($meeting.manualPause -or ($meeting.reason -and $programDecision -ne 'preserve')) {
+      [pscustomobject]@{ action = 'connect'; status = 'skipped'; connectedByCycle = $false;
+        meetingProtection = $meeting } | ConvertTo-Json -Depth 5 -Compress
+      exit 0
+    }
     if ($programDecision -eq 'preserve') {
       $proof = Get-VpnProof
       if (-not $proof.Connected) { throw 'Conexão portuguesa preexistente sem confirmação; interface preservada.' }
@@ -227,7 +263,14 @@ try {
       attempts = $proof.Attempts; windowMs = $proof.WindowMs }
     Write-ConnectionAttempt 1 'check' ($initialCheck | ConvertTo-Json -Depth 6 -Compress)
     $checks = @($initialCheck)
-    $connection = Connect-TunnelBearPrepared $prepared
+    $connection = Connect-TunnelBearPrepared $prepared -BeforeToggle { Get-ConnectMeetingProtection }
+    if ($connection.Skipped) {
+      $closed = $null
+      if ($prepared.OpenedHere) { $closed = Stop-TunnelBearProgram 'EdgeFinderCollection' -OwnedAttempt }
+      [pscustomobject]@{ action = 'connect'; status = 'skipped'; connectedByCycle = $false;
+        meetingProtection = $connection.Skipped; programCleanup = $closed } | ConvertTo-Json -Depth 5 -Compress
+      exit 0
+    }
     $proof = $connection.Proof
     $checks += $proof.Checks
     Write-ConnectionAttempt 1 'connected' "Adaptador=$($proof.Adapter), país=$($proof.Country)."
@@ -235,17 +278,25 @@ try {
       adapter = $proof.Adapter; source = $proof.Service; nativeStatus = $proof.NativeStatus; attempt = 1;
       protocol = $proof.Protocol; adapterName = $proof.AdapterName; adapterDescription = $proof.AdapterDescription;
       vpnStartedAt = $vpnStartedAt; connectedByCycle = $connection.ConnectedByCycle;
-      programClosedBefore = $programClosed; checks = $checks } | ConvertTo-Json -Depth 6 -Compress
+      programClosedBefore = $programClosed; checks = $checks; meetingProtection = $meeting } | ConvertTo-Json -Depth 6 -Compress
   } elseif ($Action -eq 'disconnect') {
     $script:CycleOwnsVpn = $true
     if ((Get-TunnelBearNativeConnection).Status -ne 'Disconnected') {
       $null = Prepare-TunnelBearWindow -ForDisconnect
       $script:CycleOwnsVpn = $true
       $switch = (Assert-TunnelBearWindow).Switch
-      if ($switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) { $switch.Toggle() }
+      if ($switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) {
+        $meetingWait = Get-OwnedDisconnectWait
+        # Refresh the counter only when the VPN was held open beyond the reading.
+        $bytesBeforeDisconnect = $null
+        if ($meetingWait.reason) { try { $bytesBeforeDisconnect = Get-TunnelBearVpnBytes } catch {} }
+        if ($meetingWait.reason) { $switch = (Assert-TunnelBearWindow).Switch }
+        if ($switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) { $switch.Toggle() }
+      }
     }
     $null = Wait-VpnProof $false 30
-    [pscustomobject]@{ action = 'disconnect'; status = 'disconnected'; vpnDisconnectedAt = (Get-Date -Format o) } | ConvertTo-Json -Compress
+    [pscustomobject]@{ action = 'disconnect'; status = 'disconnected'; vpnDisconnectedAt = (Get-Date -Format o);
+      meetingWait = $meetingWait; bytesBeforeDisconnect = $bytesBeforeDisconnect } | ConvertTo-Json -Depth 5 -Compress
   } else {
     $meter = Get-MeterReading $StableSeconds
     [pscustomobject]@{ action = 'meter'; status = (Get-TunnelBearState).Status; remainingMB = $meter } | ConvertTo-Json -Compress
@@ -253,11 +304,18 @@ try {
 } catch {
   $message = $_.Exception.Message
   if ($Action -eq 'meter-once') { [Console]::Error.WriteLine($message); exit 1 }
+  if ($Action -eq 'connect' -and $env:EDGE_TUNNEL_MANAGED -eq '1') {
+    # The session verifies ownership and invokes disconnect with its own timeout.
+    [Console]::Error.WriteLine((Protect-VpnReason $message))
+    exit 1
+  }
   try {
     if (-not $script:CycleOwnsVpn) { throw 'Conexão não pertence ao ciclo; nenhum clique de limpeza.' }
     $switch = (Assert-TunnelBearWindow).Switch
     if ($switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) {
-      $switch.Toggle()
+      $null = Get-OwnedDisconnectWait
+      $switch = (Assert-TunnelBearWindow).Switch
+      if ($switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) { $switch.Toggle() }
       $null = Wait-VpnProof $false 30
     }
   } catch {

@@ -12,7 +12,7 @@ const pageUrl = 'https://www.betano.pt/sport/basquetebol/eua/nba';
 
 function tunnel(action) {
   const result = spawnSync('powershell.exe', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', tunnelScript, action], {
-    encoding: 'utf8', timeout: 210000,
+    encoding: 'utf8', windowsHide: true, timeout: action === 'disconnect' ? 1440000 : 210000,
   });
   if (result.status !== 0) throw new Error((result.stderr || result.stdout || `TunnelBear ${action} falhou`).trim());
   return JSON.parse(result.stdout.trim());
@@ -48,6 +48,12 @@ async function main() {
   fs.mkdirSync(outputDir, { recursive: true });
   const before = tunnel('meter').remainingMB;
   const connection = tunnel('connect');
+  if (connection.status === 'skipped') {
+    const skipped = { status: 'ciclo pulado', reason: connection.meetingProtection.reason };
+    fs.writeFileSync(outputFile, JSON.stringify(skipped, null, 2));
+    console.log(JSON.stringify(skipped));
+    return;
+  }
   let browserContext;
   let disconnectError = null;
   const responses = [];
@@ -114,7 +120,9 @@ async function main() {
     report.responses = responses.map(({ payload, ...row }) => row);
   } finally {
     if (browserContext) await browserContext.close();
-    try { tunnel('disconnect'); } catch (error) { disconnectError = error.message; }
+    if (connection.connectedByCycle) {
+      try { report.disconnected = tunnel('disconnect'); } catch (error) { disconnectError = error.message; }
+    }
     report.disconnectError = disconnectError;
     try { report.afterMB = tunnel('meter').remainingMB; } catch (error) { report.meterError = error.message; }
     report.finishedAt = new Date().toISOString();

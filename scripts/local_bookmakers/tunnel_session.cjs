@@ -87,10 +87,17 @@ function createSession({ root, id, call, now = () => new Date().toISOString() })
         if (!cleaned.physicallyDisconnected || cleaned.cleanupErrors.length) throw Error(cleaned.cleanupErrors[0] || 'Limpeza da conexão própria anterior não confirmada.');
         check = observe(call('program-check'));
       }
-      if (check.decision !== 'collect') return connected(call('connect'));
+      if (check.decision !== 'collect') {
+        const result = call('connect');
+        return result.status === 'skipped' ? result : connected(result);
+      }
       claim(check);
       try {
         const result = call('connect');
+        if (result.status === 'skipped') {
+          save(ownership, { owner: null, clearedAt: now(), reason: 'meeting_protection' });
+          return result;
+        }
         if (!result.connectedByCycle) save(ownership, { owner: 'alex', observedAt: now() });
         return connected(result);
       } catch (primary) {

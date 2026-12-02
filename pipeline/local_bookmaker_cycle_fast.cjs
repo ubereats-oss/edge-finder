@@ -208,8 +208,18 @@ async function main() {
     cycle.localDateTime = spawnSync('powershell.exe', ['-NoProfile', '-Command', 'Get-Date -Format o'],
       { encoding: 'utf8', windowsHide: true, timeout: 4000 }).stdout.trim();
     const pauseReason = readCycleBudget(cycle);
-    if (pauseReason) { cycle.status = 'ciclo pulado'; cycle.pauseReason = pauseReason; return; }
+    cycle.meetingProtection = core.meetingProtection();
+    if (cycle.meetingProtection.manualPause) {
+      cycle.status = 'ciclo pulado'; cycle.pauseReason = cycle.meetingProtection.reason; return;
+    }
+    if (pauseReason && !cycle.meetingProtection.reason) {
+      cycle.status = 'ciclo pulado'; cycle.pauseReason = pauseReason; return;
+    }
     cycle.tunnelBearProgram = core.tunnel('program-check');
+    if (cycle.meetingProtection.reason && cycle.tunnelBearProgram.decision !== 'preserve') {
+      cycle.status = 'ciclo pulado'; cycle.pauseReason = cycle.meetingProtection.reason; return;
+    }
+    if (pauseReason) { cycle.status = 'ciclo pulado'; cycle.pauseReason = pauseReason; return; }
     if (cycle.tunnelBearProgram.decision === 'other_country') {
       cycle.status = 'ciclo pulado'; cycle.pauseReason = 'VPN do Alex em outro país'; return;
     }
@@ -253,6 +263,11 @@ async function main() {
     await stage('vpnConnect', async () => {
       vpnStartedAt = Date.now();
       cycle.vpn = core.tunnel('connect', startedAt, 'production_cycle');
+      if (cycle.vpn.status === 'skipped') {
+        cycle.stages.vpnConnect.skipReason = cycle.vpn.meetingProtection.reason;
+        vpnStartedAt = null;
+        return;
+      }
       cycle.tunnelBearUserProgramClosed = cycle.vpn.programClosedBefore?.closedUserProgram === true;
       vpnStartedAt = Date.parse(cycle.vpn.vpnStartedAt) || vpnStartedAt;
       vpnConnected = true;
@@ -263,6 +278,11 @@ async function main() {
       cycle.vpnProofChecks = cycle.vpn.checks || [];
       vpnBytesBefore = core.vpnNetworkBytes();
     });
+    if (cycle.vpn.status === 'skipped') {
+      cycle.status = 'ciclo pulado';
+      cycle.pauseReason = cycle.vpn.meetingProtection.reason;
+      return;
+    }
     const sampleProcesses = () => {
       const at = new Date().toISOString();
       networkProcessSnapshotAsync().then(rows => processSamples.push({ at, rows }));
@@ -357,7 +377,8 @@ async function main() {
     catch (error) { cycle.edgeWindowCheckError = error.message; }
     vpnBytesAfter = core.vpnNetworkBytes();
     if (vpnOwned) await stage('vpnDisconnect', async () => {
-      cycle.disconnected = core.tunnel('disconnect');
+      cycle.disconnected = core.tunnel('disconnect', startedAt, 'production_cycle');
+      vpnBytesAfter = cycle.disconnected.bytesBeforeDisconnect || vpnBytesAfter;
       vpnConnected = false;
       cycle.vpnDisconnectedAt = new Date().toISOString();
       cycle.vpnDurationMs = (Date.parse(cycle.disconnected.vpnDisconnectedAt) || Date.now()) - vpnStartedAt;
@@ -429,7 +450,8 @@ async function main() {
     if (vpnConnected && vpnOwned) {
       try {
         vpnBytesAfter ||= core.vpnNetworkBytes();
-        cycle.disconnected = await stage('vpnDisconnect', async () => core.tunnel('disconnect'));
+        cycle.disconnected = await stage('vpnDisconnect', async () => core.tunnel('disconnect', startedAt, 'production_cycle'));
+        vpnBytesAfter = cycle.disconnected.bytesBeforeDisconnect || vpnBytesAfter;
         vpnConnected = false;
         cycle.vpnDisconnectedAt = new Date().toISOString();
         cycle.vpnDurationMs = (Date.parse(cycle.disconnected.vpnDisconnectedAt) || Date.now()) - vpnStartedAt;
@@ -461,12 +483,14 @@ async function main() {
       const attemptFile = path.join(LOG_DIR, `tunnelbear_attempts_${startedAt.slice(0, 7)}.jsonl`);
       cycle.tunnelBearEvents = fs.existsSync(attemptFile) ? fs.readFileSync(attemptFile, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/)
         .flatMap(line => { try { const row = JSON.parse(line); return row.cycleId === startedAt &&
-          ['upgrade_closed', 'update_ignored', 'update_closed', 'data_exhausted', 'program_decision', 'user_program_closed', 'window_state'].includes(row.status) ? [row] : []; } catch { return []; } }) : [];
+          ['upgrade_closed', 'update_ignored', 'update_closed', 'data_exhausted', 'program_decision', 'user_program_closed', 'window_state', 'meeting_protection', 'meeting_disconnect_wait'].includes(row.status) ? [row] : []; } catch { return []; } }) : [];
       cycle.tunnelBearUserProgramClosed ||= cycle.tunnelBearEvents.some(row => row.status === 'user_program_closed');
     }
+    const meetingSkip = cycle.status === 'ciclo pulado' &&
+      (cycle.meetingProtection?.reason === cycle.pauseReason || cycle.vpn?.meetingProtection?.reason === cycle.pauseReason);
     try {
-      cycle.tunnelBear = collectDiagnostic(cycle, LOG_DIR);
-      if (cycle.tunnelBear.failure) {
+      if (!meetingSkip) cycle.tunnelBear = collectDiagnostic(cycle, LOG_DIR);
+      if (cycle.tunnelBear?.failure) {
         const { category } = cycle.tunnelBear.failure;
         for (const failure of cycle.vpnFailures || []) if (failure.stage === 'vpnConnect') failure.category = category;
         cycle.errorCategory = category;
@@ -498,7 +522,8 @@ async function main() {
     cycle.finishedAt = new Date().toISOString();
     cycle.dataRoot = process.env.EDGE_DATA_ROOT || ROOT;
     cycle.totalDurationMs = Math.round(performance.now() - start);
-    cycle.targetMet = cycle.totalDurationMs <= 600000;
+    const meetingDelayMs = cycle.disconnected?.meetingWait?.reason ? cycle.disconnected.meetingWait.elapsedMs : 0;
+    cycle.targetMet = cycle.totalDurationMs - meetingDelayMs <= 600000;
     cycle.vpnDurationMs ??= cycle.vpnConnectedAt ? Date.now() - vpnStartedAt : 0;
     if (!cycle.vpnProofChecks && vpnStartedAt) {
       const attempts = path.join(LOG_DIR, `tunnelbear_attempts_${startedAt.slice(0, 7)}.jsonl`);
@@ -535,6 +560,8 @@ async function main() {
       dailyVpn: cycle.dailyVpn || null,
       budgetError: cycle.budgetError || null,
       balanceError: cycle.balanceError || null, reason: cycle.pauseReason || cycle.error || null,
+      meetingProtection: cycle.vpn?.meetingProtection?.reason ? cycle.vpn.meetingProtection : cycle.meetingProtection,
+      meetingDisconnectWait: cycle.disconnected?.meetingWait || cycle.ownedCleanup?.disconnect?.meetingWait || null,
       totalDurationMs: cycle.totalDurationMs, vpnDurationMs: cycle.vpnDurationMs,
       houses: Object.fromEntries(Object.entries(cycle.reads).map(([key, read]) => [key,
         { browserBytes: read.browserBytes, readingStatus: read.readingStatus,

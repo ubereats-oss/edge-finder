@@ -22,7 +22,16 @@ function Restart-UnresponsiveTunnelBear($Initial, [switch]$Forced) {
   if ((Get-TunnelBearNativeConnection).Status -ne 'Disconnected') {
     $script:CycleOwnsVpn = $true
     $state = Assert-TunnelBearWindow
-    if ($state.Switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) { $state.Switch.Toggle() }
+    if ($state.Switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) {
+      if (($env:EDGE_TUNNEL_MANAGED -eq '1') -and (Get-ConnectMeetingProtection).reason) {
+        throw 'TunnelBear reconectou durante recuperação; desconexão própria delegada à rotina protegida.'
+      }
+      if ($env:EDGE_TUNNEL_MANAGED -ne '1' -and (Get-Command Get-OwnedDisconnectWait -ErrorAction SilentlyContinue)) {
+        $null = Get-OwnedDisconnectWait
+        $state = Assert-TunnelBearWindow
+      }
+      if ($state.Switch.Current.ToggleState -ne [System.Windows.Automation.ToggleState]::Off) { $state.Switch.Toggle() }
+    }
   }
   $null = Wait-VpnProof $false 30
   $script:CycleOwnsVpn = $false

@@ -34,24 +34,36 @@ const BLOCKED_TRACKING_URL = /google-analytics|googletagmanager|doubleclick|face
 const tunnelSessionId = `${process.pid}-${Date.now()}`;
 function tunnel(action, cycleId = '', purpose = '') {
   const attemptFile = path.join(OUTPUT_DIR, `tunnelbear_attempts_${monthKey()}.jsonl`);
+  const recorded = status => fs.existsSync(attemptFile) && fs.readFileSync(attemptFile, 'utf8')
+    .split(/\r?\n/).some(line => {
+      try { const row = JSON.parse(line); return row.cycleId === cycleId && row.status === status; }
+      catch { return false; }
+    });
   const invoke = (operation, restarted = false) => {
     const args = ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', TUNNEL, operation];
     if (operation === 'meter') args.push('-StableSeconds', '15');
+    const disconnecting = operation === 'disconnect';
+    const timeout = disconnecting ? 1440000 : operation === 'activity-check' ? 10000 : operation === 'recover' ? 90000 : 240000;
     return require('node:child_process').spawnSync('powershell.exe', args,
-      { encoding: 'utf8', windowsHide: true, timeout: operation === 'recover' ? 90000 : 240000, env: { ...process.env,
+      { encoding: 'utf8', windowsHide: true, timeout, env: { ...process.env,
+        EDGE_TUNNEL_MANAGED: '1', EDGE_MEETING_WAIT_DONE: disconnecting && cycleId && recorded('meeting_disconnect_wait') ? '1' : '0',
         EDGE_TUNNEL_ATTEMPT_LOG: attemptFile, EDGE_TUNNEL_CYCLE_ID: cycleId, EDGE_TUNNEL_PURPOSE: purpose,
         EDGE_TUNNEL_RESTARTED: restarted ? '1' : '0' } });
   };
   const { runTunnel } = require('../scripts/local_bookmakers/tunnel_runner.cjs');
   const call = operation => {
-  const result = runTunnel(operation, invoke, () => fs.existsSync(attemptFile) && fs.readFileSync(attemptFile, 'utf8')
-    .split(/\r?\n/).some(line => { try { const row = JSON.parse(line); return row.cycleId === cycleId && row.status === 'hung_reopened'; } catch { return false; } }));
+  const result = runTunnel(operation, invoke, () => recorded('hung_reopened'));
   if (result.status !== 0) throw new Error((result.stderr || result.stdout || `TunnelBear ${action} falhou`).trim());
   return JSON.parse(result.stdout.trim());
   };
   return require('../scripts/local_bookmakers/tunnel_session.cjs').createSession({
     root: process.env.EDGE_DATA_ROOT || PROJECT, id: tunnelSessionId, call,
   }).run(action);
+}
+
+function meetingProtection() {
+  try { return tunnel('activity-check'); }
+  catch { return { reason: null, manualPause: false, readErrors: ['verificação de microfone/câmera e pausa indisponível'] }; }
 }
 
 function physicalNetworkBytes() {
@@ -324,6 +336,7 @@ async function main() {
   let browser;
   let context;
   let vpnConnected = false;
+  let vpnOwned = false;
   let beforeMB = null;
   let afterMB = null;
   let networkBytesBefore = null;
@@ -336,13 +349,29 @@ async function main() {
   let error;
   let cycle = { startedAt, taskName: TASK_NAME, computerName: process.env.COMPUTERNAME, validationOnly };
   try {
+    cycle.meetingProtection = meetingProtection();
+    if (cycle.meetingProtection.reason && (cycle.meetingProtection.manualPause || tunnel('program-check').decision !== 'preserve')) {
+      cycle.status = 'ciclo pulado';
+      cycle.pauseReason = cycle.meetingProtection.reason;
+      cycle.finishedAt = new Date().toISOString();
+      fs.writeFileSync(outputFile, JSON.stringify(cycle, null, 2));
+      return;
+    }
     assertTunnelBudget();
     networkBytesBefore = physicalNetworkBytes();
     try { beforeMB = tunnel('meter').remainingMB; } catch (meterError) { cycle.meterBeforeError = meterError.message; }
     cycle.vpn = tunnel('connect', startedAt, validationOnly ? 'betano_football_validation'
       : fs.existsSync(path.join(OUTPUT_DIR, 'feed-probe-request.json')) ? 'feed_probe'
         : fs.existsSync(BWIN_VALIDATION_REQUEST) ? 'bwin_validation' : 'production_cycle');
+    if (cycle.vpn.status === 'skipped') {
+      cycle.status = 'ciclo pulado';
+      cycle.pauseReason = cycle.vpn.meetingProtection.reason;
+      cycle.finishedAt = new Date().toISOString();
+      fs.writeFileSync(outputFile, JSON.stringify(cycle, null, 2));
+      return;
+    }
     vpnConnected = true;
+    vpnOwned = cycle.vpn.connectedByCycle === true;
     const sampleNetworkProcesses = () => networkProcessSamples.push({ at: new Date().toISOString(), rows: networkProcessSnapshot() });
     sampleNetworkProcesses();
     networkProcessTimer = setInterval(sampleNetworkProcesses, 5000);
@@ -356,7 +385,10 @@ async function main() {
     cycle.feedProbe = await scheduledFeedProbe(context, OUTPUT_DIR);
     if (cycle.feedProbe) {
       vpnBytesAfter = vpnNetworkBytes();
-      cycle.disconnected = tunnel('disconnect');
+      if (vpnOwned) {
+        cycle.disconnected = tunnel('disconnect', startedAt);
+        vpnBytesAfter = cycle.disconnected.bytesBeforeDisconnect || vpnBytesAfter;
+      }
       vpnConnected = false;
       clearInterval(networkProcessTimer);
       networkBytesAfter = physicalNetworkBytes();
@@ -523,7 +555,10 @@ async function main() {
     if (!games.length) throw new Error('Endpoint Betano sem jogos elegíveis nas próximas 12h.');
     await page.goto('about:blank');
     vpnBytesAfter = vpnNetworkBytes();
-    cycle.disconnected = tunnel('disconnect');
+    if (vpnOwned) {
+      cycle.disconnected = tunnel('disconnect', startedAt);
+      vpnBytesAfter = cycle.disconnected.bytesBeforeDisconnect || vpnBytesAfter;
+    }
     vpnConnected = false;
     clearInterval(networkProcessTimer);
     networkBytesAfter = physicalNetworkBytes();
@@ -734,13 +769,17 @@ async function main() {
     if (context) await context.unroute('**/*').catch(() => {});
     if (browser) await browser.close().catch(() => {});
     if (networkProcessTimer) clearInterval(networkProcessTimer);
-    if (vpnConnected) {
-      try { if (vpnBytesBefore && !vpnBytesAfter) vpnBytesAfter = vpnNetworkBytes();
-        cycle.disconnected = tunnel('disconnect'); vpnConnected = false; } catch (disconnectError) {
+    if (vpnConnected && vpnOwned) {
+      try {
+        if (vpnBytesBefore && !vpnBytesAfter) vpnBytesAfter = vpnNetworkBytes();
+        cycle.disconnected = tunnel('disconnect', startedAt);
+        vpnBytesAfter = cycle.disconnected.bytesBeforeDisconnect || vpnBytesAfter;
+        vpnConnected = false;
+      } catch (disconnectError) {
         error = new Error(`${error?.message || 'ciclo falhou'}; VPN não desligou: ${disconnectError.message}`);
       }
     }
-    if (networkBytesBefore && !usageRecorded) {
+    if (cycle.status !== 'ciclo pulado' && networkBytesBefore && !usageRecorded) {
       try { if (!networkBytesAfter && !vpnConnected) networkBytesAfter = physicalNetworkBytes();
         const usage = recordTunnelUsage({ startedAt, beforeMB, afterMB, networkBytesBefore, networkBytesAfter,
           vpnBytesBefore, vpnBytesAfter,
@@ -765,7 +804,7 @@ async function main() {
 
 module.exports = { readSelections, adaptTotalsAndHandicaps, assertTunnelBudget, recordTunnelUsage,
   tunnelCycleAffordable, monthKey, MAX_MEASURED_CYCLE_MB,
-  ensureEdge, initialJson, freshJson, tunnel, database, authenticate, physicalNetworkBytes, vpnNetworkBytes,
+  ensureEdge, initialJson, freshJson, tunnel, meetingProtection, database, authenticate, physicalNetworkBytes, vpnNetworkBytes,
   networkProcessSnapshot, summarizeNetworkProcesses, updateFailure };
 if (require.main === module) {
   const run = process.argv.includes('--legacy') || process.argv.includes('--validate-football')

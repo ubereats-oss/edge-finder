@@ -13,7 +13,7 @@ const eventPath = '/api/sports/BASK/hot/trending/leagues/441g/events';
 
 function tunnel(action) {
   const result = spawnSync('powershell.exe', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', tunnelScript, action], {
-    encoding: 'utf8', timeout: 240000,
+    encoding: 'utf8', windowsHide: true, timeout: action === 'disconnect' ? 1440000 : 240000,
   });
   if (result.status !== 0) throw new Error((result.stderr || result.stdout || `TunnelBear ${action} falhou`).trim());
   return JSON.parse(result.stdout.trim());
@@ -46,6 +46,7 @@ async function main() {
   let page;
   let endpoint;
   let disconnectError = null;
+  let vpnOwned = false;
   try {
     context = await chromium.launchPersistentContext(profileDir, {
       channel: 'chrome', headless: false, locale: 'pt-PT', timezoneId: 'Europe/Lisbon',
@@ -59,6 +60,14 @@ async function main() {
       const before = tunnel('meter').remainingMB;
       const connection = tunnel('connect');
       const cycle = { index, startedAt: new Date().toISOString(), beforeMB: before, connection };
+      if (connection.status === 'skipped') {
+        cycle.status = 'ciclo pulado';
+        cycle.reason = connection.meetingProtection.reason;
+        cycles.push(cycle);
+        fs.writeFileSync(outputFile, JSON.stringify({ cycles }, null, 2));
+        break;
+      }
+      vpnOwned = connection.connectedByCycle === true;
       try {
         let payload;
         if (index === 1) {
@@ -108,7 +117,10 @@ async function main() {
       } catch (error) {
         cycle.error = error.message;
       } finally {
-        try { tunnel('disconnect'); } catch (error) { disconnectError = error.message; }
+        if (vpnOwned) {
+          try { cycle.disconnected = tunnel('disconnect'); vpnOwned = false; }
+          catch (error) { disconnectError = error.message; }
+        }
         try { cycle.afterMB = tunnel('meter').remainingMB; }
         catch (error) { cycle.meterError = error.message; }
         cycle.deltaMB = Number.isFinite(cycle.beforeMB) && Number.isFinite(cycle.afterMB)
@@ -122,13 +134,17 @@ async function main() {
     }
   } finally {
     if (context) await context.close();
-    try { tunnel('disconnect'); } catch (error) { disconnectError ||= error.message; }
+    if (vpnOwned) {
+      try { tunnel('disconnect'); } catch (error) { disconnectError ||= error.message; }
+    }
   }
   const summary = cycles.map(({ index, beforeMB, afterMB, deltaMB, navigationStatus,
-    source, events, normalizedSelectionCount, error, meterError }) => ({ index, beforeMB, afterMB,
-    deltaMB, navigationStatus, source, events, normalizedSelectionCount, error, meterError }));
+    source, events, normalizedSelectionCount, error, meterError, status, reason }) => ({ index, beforeMB, afterMB,
+    deltaMB, navigationStatus, source, events, normalizedSelectionCount, error, meterError, status, reason }));
   console.log(JSON.stringify({ outputFile, summary, disconnectError }));
-  if (cycles.length !== 3 || cycles.some(cycle => cycle.error || !Number.isFinite(cycle.afterMB))) process.exitCode = 1;
+  const attempted = cycles.filter(cycle => cycle.status !== 'ciclo pulado');
+  if ((!cycles.some(cycle => cycle.status === 'ciclo pulado') && cycles.length !== 3) ||
+      attempted.some(cycle => cycle.error || !Number.isFinite(cycle.afterMB))) process.exitCode = 1;
 }
 
 main().catch(error => { console.error(error.message); process.exitCode = 1; });

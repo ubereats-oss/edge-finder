@@ -6,3 +6,14 @@ test('estado real velho aceito pela política nãoédesconectado antesdeconectar
 for(const country of ['PT','DE'])test(`contrafactual declarado: programaAlex Connected/${country} nuncaédesligado`,t=>{const check={...structuredClone(current.alexProgram),nativeStatus:'Connected',nativeCountry:country,decision:country==='PT'?'preserve':'other_country'};const s=setup(t,check);s.session('alex').run('program-check');s.session('alex').run('connect');s.session('alex').run('cleanup-owned');assert.equal(s.calls.includes('disconnect'),false);assert.equal(s.calls.includes('program-close-owned'),false);});
 test('Connecting real comprogramaAlex continua protegido',t=>{const check=structuredClone(current.alexProgram);const s=setup(t,check,action=>{if(action==='connect')throw Error('VPN_STATE_UNCONFIRMED')});assert.throws(()=>s.session('alex').run('connect'),/VPN_STATE_UNCONFIRMED/);assert.equal(s.session('alex').run('cleanup-owned').preservedForUser,true);assert.equal(s.calls.includes('disconnect'),false);});
 test('erro genérico de preparação: cancela tentativa própriaConnecting efechasomenteUI própria',t=>{const check={decision:'collect',nativeStatus:'Disconnected',programs:[]};let close=0;const s=setup(t,check,action=>{if(action==='connect'){check.nativeStatus='Connecting';check.programs=[{Desktop:'EdgeFinderCollection'}];throw Error('Janela inesperada original')}if(action==='disconnect')throw Error('Desconexão não confirmada real: adaptador=Down; TunnelBear=Connecting');if(action==='program-close-owned'){close++;check.programs=[];return{closedCount:1}}});assert.throws(()=>s.session('unexpected').run('connect'),e=>{assert.equal(e.message,'Janela inesperada original');assert.equal(e.cleanup.physicallyDisconnected,true);assert.equal(e.cleanup.state.nativeStatus,'Connecting');return true});assert.equal(close,1);assert.equal(JSON.parse(fs.readFileSync(path.join(s.root,'.local_logs/betano/vpn-ownership.json'))).owner,null);});
+
+
+test('proteção de reunião libera a intenção de VPN sem tentar limpar conexão ou programa', t => {
+  const check = { decision: 'collect', nativeStatus: 'Disconnected', programs: [] };
+  const decision = { status: 'skipped', connectedByCycle: false, meetingProtection: { reason: 'microfone/câmera em uso' } };
+  const s = setup(t, check, action => action === 'connect' ? decision : undefined);
+  assert.equal(s.session('meeting').run('connect'), decision);
+  assert.deepEqual(s.calls, ['program-check', 'connect']);
+  const marker = JSON.parse(fs.readFileSync(path.join(s.root, '.local_logs/betano/vpn-ownership.json')));
+  assert.equal(marker.owner, null);
+});

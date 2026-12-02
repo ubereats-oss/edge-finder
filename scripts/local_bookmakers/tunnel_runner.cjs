@@ -9,7 +9,7 @@ function runTunnel(action, invoke, alreadyRestarted = () => false) {
     throw new Error('TunnelBear travado; VPN preexistente do Alex preservado, ciclo sem conexão.');
   if (alreadyRestarted()) throw new Error('TunnelBear travou após reinício; segunda reabertura proibida.');
   const recovery = invoke('recover');
-  if (recovery.status !== 0) return recovery;
+  if (recovery.status !== 0 || (recovery.stdout && JSON.parse(recovery.stdout).status === 'skipped')) return recovery;
   return invoke(action, true);
 }
 module.exports = { runTunnel };
