@@ -47,7 +47,8 @@ function octoberReview(cycles, opportunities, budget) {
   return lines.join('\n');
 }
 function composeHealth({ cycles = [], runs = [], opportunities = [], budget = {}, priorErrors = [], octoberBudget = {},
-  nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null }, now = Date.now()) {
+  nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null,
+  nbaPropsRound = null }, now = Date.now()) {
   const start = now - DAY_MS;
   const allRecent = cycles.filter(row => Date.parse(row.startedAt) >= start && Date.parse(row.startedAt) < now);
   const recent = allRecent.filter(row => cycleOrigin(row) === 'scheduler');
@@ -117,7 +118,8 @@ function composeHealth({ cycles = [], runs = [], opportunities = [], budget = {}
   if (issues.some(row => row.category === 'TunnelBear pede login')) lines.push('TunnelBear pede login: abrir o TunnelBear e fazer login.');
   if (observationPolicy.nfl && nflEntries !== null) lines.push(observationHealth.nflHealth(nflEntries, now).text);
   else if (observationPolicy.nfl && nflError) lines.push('NFL (observação): não confirmado — histórico central indisponível.');
-  if (nbaPropsEntries !== null) lines.push(nbaPropsObservation.health(nbaPropsEntries, now).text);
+  if (nbaPropsEntries !== null) lines.push(nbaPropsObservation.health(nbaPropsEntries, now,
+    nbaPropsRound ? { ...nbaPropsRound, reason: sanitizeReason(nbaPropsRound.reason || '') } : null).text);
   else if (observationPolicy.nbaPlayerPoints && nbaPropsError) lines.push('Props NBA (observação): não confirmado — registro indisponível.');
   const sampleLine = observationHealth.sampleHealth(nbaSample, now);
   if (sampleLine) lines.push(sampleLine);
@@ -193,7 +195,7 @@ async function loadHealth(db, token, now = Date.now(), fetchImpl = fetch, { read
     if (row.status === 'send_failed') errors.push(`Telegram anterior: ${row.error || 'falha sem detalhe'}`);
   }
   for (const alert of alerts.docs) errors.push(`Aviso Telegram ${alert.id}: ${alert.data().error}`);
-  let nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null;
+  let nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null, nbaPropsRound = null;
   if (observationPolicy.nfl) {
     try { nflEntries = await observationHealth.loadNflLedger(token, fetchImpl); }
     catch (error) { nflError = error.message; }
@@ -203,10 +205,15 @@ async function loadHealth(db, token, now = Date.now(), fetchImpl = fetch, { read
       .select('apiSport', 'eventId', 'comparedAt', 'commenceTime', 'closingStatus', 'clvPct', 'annulled', 'status').get())
       .docs.map(doc => doc.data());
   } catch (error) { nbaPropsError = error.message; }
+  try {
+    nbaPropsRound = (await db.collection(nbaPropsObservation.DAILY_COLLECTION).orderBy('date', 'desc').limit(1)
+      .select('date', 'status', 'reason', 'games', 'synchronizedPairs', 'credits', 'uncertainCredits', 'roundMB', 'roundMBEstimated').get())
+      .docs[0]?.data() || null;
+  } catch { nbaPropsRound = { status: 'não confirmado', reason: 'registro da rodada indisponível' }; }
   try { nbaSample = (await db.collection('system').doc('nbaPropsSampleHealth').get()).data() || null; }
   catch { nbaSample = { attempts: [{ status: 'failed', reason: 'estado da amostragem indisponível' }] }; }
   return composeHealth({ cycles: cycles.docs.map(doc => doc.data()), runs,
     opportunities: opportunities.docs.map(doc => doc.data()), budget: budget.data() || {}, priorErrors: errors,
-    octoberBudget: octoberBudget?.data() || {}, nflEntries, nflError, nbaSample, nbaPropsEntries, nbaPropsError }, now);
+    octoberBudget: octoberBudget?.data() || {}, nflEntries, nflError, nbaSample, nbaPropsEntries, nbaPropsError, nbaPropsRound }, now);
 }
 module.exports = { scheduledSlots, composeHealth, loadHealth, reportDay, octoberReview, splitHealthMessages, sendHealthReport };

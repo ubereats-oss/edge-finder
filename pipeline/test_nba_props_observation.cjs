@@ -57,6 +57,14 @@ test('saúde usa bootstrap oficial e não envia indicação', () => {
   const result = closing.health([], now);
   assert.match(result.text, /Props NBA \(observação\): 0 indicações/);
   assert.equal(result.score.n, 0);
+  assert.match(result.text, /Rodada diária: sem registro/);
+});
+
+test('saúde distingue rodada falha de zero indicações, sem afirmar execução inexistente', () => {
+  const result = closing.health([], now, { date: '2026-11-22', status: 'failed',
+    reason: 'contrafactual: HTTP 403 na página' });
+  assert.match(result.text, /falhou: contrafactual: HTTP 403/);
+  assert.doesNotMatch(result.text, /Última rodada .*concluída/);
 });
 
 test('exceção de um lado é exclusiva de props NBA; integridade completa continua obrigatória nos demais mercados', () => {

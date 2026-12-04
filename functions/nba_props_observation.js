@@ -21,7 +21,7 @@ function reserve(rows, now = Date.now()) {
     costSource: 'props_nba:player_points,pinnacle,uma chamada por evento' };
 }
 
-function health(rows, now = Date.now()) {
+function health(rows, now = Date.now(), round = null) {
   const counts = { capturado: 0, pendente: 0, perdido: 0 };
   for (const row of rows) counts[closingState(row, now)]++;
   const recent = rows.filter(row => Date.parse(row.comparedAt) >= now - 86400000
@@ -30,8 +30,22 @@ function health(rows, now = Date.now()) {
   const percent = n => Number.isFinite(n) ? `${n.toFixed(2).replace('.', ',')}%` : 'não disponível';
   const interval = Number.isFinite(score.lower) && Number.isFinite(score.upper)
     ? `[${percent(score.lower)}; ${percent(score.upper)}]` : 'não disponível';
+  let roundText = ' Rodada diária: sem registro.';
+  if (round) {
+    const status = { complete: 'concluída', failed: 'falhou', running: 'em andamento',
+      credit_limit: 'interrompida pelo limite de créditos' }[round.status] || 'não confirmado';
+    roundText = ` Última rodada ${round.date || 'sem data'}: ${status}`;
+    if (round.status === 'complete') {
+      const games = Array.isArray(round.games) ? round.games.filter(game => game.read).length : 'não disponível';
+      const mb = Number.isFinite(round.roundMB) ? `${round.roundMBEstimated ? '~' : ''}${round.roundMB.toFixed(2)} MB` : 'MB não disponíveis';
+      roundText += `, ${games} jogos, ${round.synchronizedPairs ?? 'não disponível'} pares, ${round.credits ?? 'não disponível'} créditos`;
+      if (round.uncertainCredits) roundText += ` (+${round.uncertainCredits} não confirmados)`;
+      roundText += `, ${mb}`;
+    } else if (round.reason) roundText += `: ${String(round.reason).replace(/\s+/g, ' ').slice(0, 140)}`;
+    roundText += '.';
+  }
   return { recent, closing: counts, score,
-    text: `Props NBA (observação): ${recent} indicações nas últimas 24 h; fechamentos: ${counts.capturado} capturados, ${counts.pendente} pendentes, ${counts.perdido} perdidos; placar acumulado: ${score.n} com CLV, CLV médio ${percent(score.mean)}, IC95 ${interval}.` };
+    text: `Props NBA (observação): ${recent} indicações nas últimas 24 h; fechamentos: ${counts.capturado} capturados, ${counts.pendente} pendentes, ${counts.perdido} perdidos; placar acumulado: ${score.n} com CLV, CLV médio ${percent(score.mean)}, IC95 ${interval}.${roundText}` };
 }
 
 function closingUpdate(row, event, now = Date.now()) {
