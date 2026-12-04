@@ -5,6 +5,13 @@ const affected = new Set();
 for (const file of changedFiles) {
   if (!file.startsWith('functions/')) continue;
 
+  if (['functions/nba_props_observation.js', 'functions/observation_policy.js'].includes(file)) {
+    for (const name of ['closingOddsScheduler', 'compareLocalBookmakerRead', 'dailyEdgeFinderHealth',
+      'notifyOddsApiExternalUse', 'notifyPlacardOpportunity', 'revalidatePlacardOpportunities', 'syncOddsBr'])
+      affected.add(name);
+    continue;
+  }
+
   if (['functions/edge_health.js', 'functions/observation_health.js'].includes(file)) {
     affected.add('dailyEdgeFinderHealth');
     continue;

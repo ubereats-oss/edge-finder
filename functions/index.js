@@ -14,6 +14,8 @@ const placardPart4 = require('./placard_part4');
 const edgeHealth = require('./edge_health');
 const budgetAlerts = require('./budget_alerts');
 const marketIntegrity = require('./market_integrity');
+const observationPolicy = require('./observation_policy');
+const nbaPropsObservation = require('./nba_props_observation');
 
 initializeApp();
 const db = getFirestore();
@@ -780,6 +782,10 @@ exports.closingOddsScheduler = onSchedule(
     await dispatchPlacardClosingIfDue(token, now);
     await dispatchReadyBookmakerRead(token);
     await dispatchPlacardScanIfDue(token, now);
+
+      if (observationPolicy.nbaPlayerPoints)
+        await nbaPropsObservation.dispatchClosingIfDue(db, () => dispatchCaptureWorkflow(token), now);
+      if (!observationPolicy.nfl) return;
 
     let entries;
     try {

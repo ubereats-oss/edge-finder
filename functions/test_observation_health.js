@@ -38,8 +38,9 @@ test('noite real sem execução é falha de registro, nunca conclusão inventada
 test('as novas linhas são apenas acrescentadas; todo texto e contagens anteriores ficam idênticos', () => {
   const base = { cycles: [], runs: [], opportunities: [], budget: {} };
   const original = composeHealth(base, now);
-  const extended = composeHealth({ ...base, nflEntries: nfl, nbaSample: sample }, now);
-  assert.ok(extended.text.startsWith(original.text + '\nNFL (observação):'));
+  const extended = composeHealth({ ...base, nflEntries: nfl, nbaSample: sample, nbaPropsEntries: [] }, now);
+  assert.ok(extended.text.startsWith(original.text + '\nProps NBA (observação):'));
+  assert.ok(!extended.text.includes('NFL (observação):'));
   assert.deepEqual(extended.counts, original.counts);
   assert.deepEqual(extended.errors, original.errors);
   assert.equal(extended.text.split('\n').length, original.text.split('\n').length + 2);

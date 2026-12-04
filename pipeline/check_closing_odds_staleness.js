@@ -20,6 +20,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const observationPolicy = require('../functions/observation_policy');
 
 const HISTORY_DIR = path.join(__dirname, '..', 'odds_history');
 const MARKER_FILE = path.join(__dirname, '..', '_closing_odds_alert_marker.json');
@@ -51,6 +52,7 @@ function jogosSemNenhumaTentativa() {
     let entries;
     try { entries = JSON.parse(fs.readFileSync(path.join(HISTORY_DIR, f), 'utf-8')); } catch { continue; }
     for (const e of entries) {
+      if (e.esporte === 'americanfootball/nfl' && !observationPolicy.nfl) continue;
       if (e.hasModelProb === false || e.validForCalibration === false) continue;
       const markets = SPORT_MARKET_KEYS[e.esporte];
       if (!markets || !markets.includes(e.market)) continue;

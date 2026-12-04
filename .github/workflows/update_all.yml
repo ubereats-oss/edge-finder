@@ -329,7 +329,7 @@ jobs:
 
   # ── NFL (set-fev) — observação: indicações/CLV, sem apostas/Telegram ────
   nfl:
-    if: true
+    if: false
     runs-on: ubuntu-latest
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

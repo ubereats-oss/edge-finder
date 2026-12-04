@@ -373,6 +373,24 @@ async function main() {
           : /Timeout|timed? out|ao atingir/i.test(result.reason.message) ? 'timeout' : 'failed',
       });
     }
+    try {
+      const props = require('./nba_props_daily.cjs');
+      const due = props.eligibleGames(cycle, Date.now()).length > 0;
+      if (due) cycle.propsNbaProtection = core.meetingProtection();
+      const bytesBefore = due ? core.vpnNetworkBytes() : null;
+      cycle.browserMetrics.propsNba = {};
+      cycle.propsNba = await stage('propsNba', () => props.run({ db, cycle,
+        readPage: (game, pinnacle) => boundedRead(context,
+          scoped => require('../scripts/local_bookmakers/betano_player_points.cjs').read(scoped, game, pinnacle),
+          120000, edgeWindow, () => {}, cycle.browserMetrics.propsNba) }));
+      if (cycle.propsNba.attempted) {
+        const charge = classifyVpnCharge(true, bytesBefore, core.vpnNetworkBytes());
+        cycle.propsNba.adapterMB = charge.bytes / 1000000;
+        cycle.propsNba.estimated = charge.estimated;
+      }
+    } catch (error) {
+      cycle.propsNba = { status: 'failed', reason: error.message };
+    }
     try { cycle.edgeMinimizedAfterReads = edgeWindow('state').minimized; }
     catch (error) { cycle.edgeWindowCheckError = error.message; }
     vpnBytesAfter = core.vpnNetworkBytes();
@@ -521,6 +539,16 @@ async function main() {
     }
     cycle.finishedAt = new Date().toISOString();
     cycle.dataRoot = process.env.EDGE_DATA_ROOT || ROOT;
+    if (cycle.propsNba?.attempted && db) {
+      try {
+        await db.collection('_nba_props_observation_daily').doc(cycle.propsNba.date).set({
+          cycleFinishedAt: cycle.finishedAt, cycleStatus: cycle.status,
+          cycleMB: cycle.vpnAdapterMB ?? null, estimated: cycle.vpnEstimate ?? null,
+          roundMB: cycle.propsNba.adapterMB ?? null, roundMBEstimated: cycle.propsNba.estimated ?? null,
+          vpnPreservedForUser: cycle.vpnPreservedForUser === true,
+          vpnDisconnectedAt: cycle.vpnDisconnectedAt || null }, { merge: true });
+      } catch (error) { cycle.propsNba.healthSyncError = error.message; }
+    }
     cycle.totalDurationMs = Math.round(performance.now() - start);
     const meetingDelayMs = cycle.disconnected?.meetingWait?.reason ? cycle.disconnected.meetingWait.elapsedMs : 0;
     cycle.targetMet = cycle.totalDurationMs - meetingDelayMs <= 600000;

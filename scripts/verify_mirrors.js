@@ -122,6 +122,8 @@ if (new Set(integrityModules).size !== 1) fail('integridade divergiu entre pipel
 verifyClosingOddsRules();
 if (read('pipeline/odds_api_monthly_budget.js') !== read('functions/odds_api_monthly_budget.js'))
   fail('odds_api_monthly_budget divergiu entre pipeline e functions');
+if (read('pipeline/nba_props_observation.js') !== read('functions/nba_props_observation.js'))
+  fail('nba_props_observation divergiu entre pipeline e functions');
 verifyRiskConfig();
 
 if (!process.exitCode) {

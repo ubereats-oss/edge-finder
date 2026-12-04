@@ -5,6 +5,8 @@ const { pruneCloudStateLines } = require('./tunnelbear_retention');
 const { classifyCycle, groupedIssues, sanitizeReason } = require('./local_cycle_health');
 const { cycleOrigin } = require('./local_cycle_origin');
 const observationHealth = require('./observation_health');
+const observationPolicy = require('./observation_policy');
+const nbaPropsObservation = require('./nba_props_observation');
 
 const DAY_MS = 24 * 3600000;
 const reportDay = (now = new Date()) => brasilDay(now);
@@ -45,7 +47,7 @@ function octoberReview(cycles, opportunities, budget) {
   return lines.join('\n');
 }
 function composeHealth({ cycles = [], runs = [], opportunities = [], budget = {}, priorErrors = [], octoberBudget = {},
-  nflEntries = null, nflError = null, nbaSample = null }, now = Date.now()) {
+  nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null }, now = Date.now()) {
   const start = now - DAY_MS;
   const allRecent = cycles.filter(row => Date.parse(row.startedAt) >= start && Date.parse(row.startedAt) < now);
   const recent = allRecent.filter(row => cycleOrigin(row) === 'scheduler');
@@ -113,8 +115,10 @@ function composeHealth({ cycles = [], runs = [], opportunities = [], budget = {}
   lines.push('Erros por categoria:', ...(errors.length ? errors : ['nenhum registrado']));
   for (const summary of [...new Set(recent.map(row => row.tunnelBear?.screenSummary).filter(Boolean))].slice(-5)) lines.push('Tela TunnelBear: ' + sanitizeReason(summary));
   if (issues.some(row => row.category === 'TunnelBear pede login')) lines.push('TunnelBear pede login: abrir o TunnelBear e fazer login.');
-  if (nflEntries !== null) lines.push(observationHealth.nflHealth(nflEntries, now).text);
-  else if (nflError) lines.push('NFL (observação): não confirmado — histórico central indisponível.');
+  if (observationPolicy.nfl && nflEntries !== null) lines.push(observationHealth.nflHealth(nflEntries, now).text);
+  else if (observationPolicy.nfl && nflError) lines.push('NFL (observação): não confirmado — histórico central indisponível.');
+  if (nbaPropsEntries !== null) lines.push(nbaPropsObservation.health(nbaPropsEntries, now).text);
+  else if (observationPolicy.nbaPlayerPoints && nbaPropsError) lines.push('Props NBA (observação): não confirmado — registro indisponível.');
   const sampleLine = observationHealth.sampleHealth(nbaSample, now);
   if (sampleLine) lines.push(sampleLine);
   const text = lines.join('\n');
@@ -189,13 +193,20 @@ async function loadHealth(db, token, now = Date.now(), fetchImpl = fetch, { read
     if (row.status === 'send_failed') errors.push(`Telegram anterior: ${row.error || 'falha sem detalhe'}`);
   }
   for (const alert of alerts.docs) errors.push(`Aviso Telegram ${alert.id}: ${alert.data().error}`);
-  let nflEntries = null, nflError = null, nbaSample = null;
-  try { nflEntries = await observationHealth.loadNflLedger(token, fetchImpl); }
-  catch (error) { nflError = error.message; }
+  let nflEntries = null, nflError = null, nbaSample = null, nbaPropsEntries = null, nbaPropsError = null;
+  if (observationPolicy.nfl) {
+    try { nflEntries = await observationHealth.loadNflLedger(token, fetchImpl); }
+    catch (error) { nflError = error.message; }
+  }
+  try {
+    nbaPropsEntries = (await db.collection(nbaPropsObservation.COLLECTION)
+      .select('apiSport', 'eventId', 'comparedAt', 'commenceTime', 'closingStatus', 'clvPct', 'annulled', 'status').get())
+      .docs.map(doc => doc.data());
+  } catch (error) { nbaPropsError = error.message; }
   try { nbaSample = (await db.collection('system').doc('nbaPropsSampleHealth').get()).data() || null; }
   catch { nbaSample = { attempts: [{ status: 'failed', reason: 'estado da amostragem indisponível' }] }; }
   return composeHealth({ cycles: cycles.docs.map(doc => doc.data()), runs,
     opportunities: opportunities.docs.map(doc => doc.data()), budget: budget.data() || {}, priorErrors: errors,
-    octoberBudget: octoberBudget?.data() || {}, nflEntries, nflError, nbaSample }, now);
+    octoberBudget: octoberBudget?.data() || {}, nflEntries, nflError, nbaSample, nbaPropsEntries, nbaPropsError }, now);
 }
 module.exports = { scheduledSlots, composeHealth, loadHealth, reportDay, octoberReview, splitHealthMessages, sendHealthReport };
