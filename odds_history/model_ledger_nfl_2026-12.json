@@ -2887,16 +2887,16 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": 216.5,
+    "adjustedClosingLine": 217.5,
     "adjustedClosingOverOdds": 1.9,
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
-    "lineAdjustedClv": -1.17,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.644Z",
+    "lineAdjustedClv": -0.28,
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
-        "line": 216.5,
+        "line": 217.5,
         "price": 1.9
       }
     ]
@@ -2950,7 +2950,7 @@
     "adjustedClosingUnderOdds": 1.87,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": 3.58,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.644Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -3008,7 +3008,7 @@
     "adjustedClosingUnderOdds": 1.91,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -1.85,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.644Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -3343,7 +3343,7 @@
         "price": 1.85
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.644Z"
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|47.5|Over",
@@ -3397,7 +3397,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -18.48,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.644Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -3455,7 +3455,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -15.7,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.862Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -3659,19 +3659,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": 16.5,
-    "adjustedClosingOverOdds": 1.86,
-    "adjustedClosingUnderOdds": 1.93,
+    "adjustedClosingLine": 17.5,
+    "adjustedClosingOverOdds": 1.92,
+    "adjustedClosingUnderOdds": 1.87,
     "closingLineMovement": "contra",
-    "lineAdjustedClv": -11.61,
+    "lineAdjustedClv": -11.15,
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
-        "line": 16.5,
-        "price": 1.86
+        "line": 17.5,
+        "price": 1.92
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "clvNoVig": -4.01,
     "closingNoVigSource": "consensus_us",
     "closingNoVigNCasas": 1
@@ -3732,7 +3732,7 @@
         "price": 1.83
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z"
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Xavier Worthy|receptionYards|21.5|Over",
@@ -3783,7 +3783,7 @@
     "adjustedClosingUnderOdds": 1.87,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -19.26,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4152,7 +4152,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -3.81,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4359,7 +4359,7 @@
     "adjustedClosingUnderOdds": 1.93,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -11.15,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4417,7 +4417,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -15.18,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4475,7 +4475,7 @@
     "adjustedClosingUnderOdds": 1.89,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -16.38,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4533,7 +4533,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -18.96,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4591,7 +4591,7 @@
     "adjustedClosingUnderOdds": 1.83,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -20.07,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4649,7 +4649,7 @@
     "adjustedClosingUnderOdds": 1.85,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": 56.82,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -4767,7 +4767,7 @@
         "price": 1.67
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z"
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|receptions|3.5|Over",
@@ -5040,7 +5040,7 @@
         "price": 1.57
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "clvNoVig": -11.76,
     "closingNoVigSource": "consensus_us",
     "closingNoVigNCasas": 1
@@ -5354,7 +5354,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": 0.9,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -5412,7 +5412,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": 0.39,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -5470,7 +5470,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -3.56,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -12400,7 +12400,7 @@
         "price": 1.88
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "clvNoVig": -6.25,
     "closingNoVigSource": "consensus_us",
     "closingNoVigNCasas": 1
@@ -12777,7 +12777,7 @@
         "price": 1.86
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "clvNoVig": -2.72,
     "closingNoVigSource": "consensus_us",
     "closingNoVigNCasas": 1
@@ -12838,7 +12838,7 @@
         "price": 1.88
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z"
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|42.5|Over",
@@ -12896,10 +12896,10 @@
         "price": 1.87
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
-    "clvNoVig": -8.38,
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
+    "clvNoVig": -8.18,
     "closingNoVigSource": "consensus_us",
-    "closingNoVigNCasas": 4
+    "closingNoVigNCasas": 3
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Josh Downs|receptionYards|37.5|Over",
@@ -13523,7 +13523,7 @@
     "adjustedClosingUnderOdds": 2.05,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -3.33,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -13890,7 +13890,7 @@
         "price": 1.86
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "clvNoVig": -5.14,
     "closingNoVigSource": "consensus_us",
     "closingNoVigNCasas": 2
@@ -14201,7 +14201,7 @@
     "adjustedClosingUnderOdds": 1.89,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -7.15,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -14956,7 +14956,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -2.8,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -15017,7 +15017,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -10.43,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.645Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -15337,7 +15337,7 @@
         "price": 1.85
       }
     ],
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z"
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.863Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|rushYards|22.5|Over",
@@ -33720,7 +33720,7 @@
     "adjustedClosingUnderOdds": 2.45,
     "closingLineMovement": "contra",
     "lineAdjustedClv": 3.18,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -33937,7 +33937,7 @@
     "adjustedClosingUnderOdds": 1.43,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -11.6,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -34019,7 +34019,7 @@
     "adjustedClosingUnderOdds": 1.43,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -19.86,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -34146,7 +34146,7 @@
     "adjustedClosingUnderOdds": 1.87,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -5.36,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -34451,7 +34451,7 @@
     "adjustedClosingUnderOdds": 2.5,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -2.65,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -34885,7 +34885,7 @@
     "adjustedClosingUnderOdds": 1.5,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -6.61,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -34959,7 +34959,7 @@
     "adjustedClosingUnderOdds": 2.55,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -1.82,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -35033,7 +35033,7 @@
     "adjustedClosingUnderOdds": 2.15,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -9.36,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -35107,7 +35107,7 @@
     "adjustedClosingUnderOdds": 1.67,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -11.64,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -35226,7 +35226,7 @@
     "adjustedClosingUnderOdds": 2.6,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -15.44,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -35573,7 +35573,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -1.4,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -35886,7 +35886,7 @@
     "adjustedClosingUnderOdds": 1.88,
     "closingLineMovement": "contra",
     "lineAdjustedClv": -12.02,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -36234,7 +36234,7 @@
     "adjustedClosingUnderOdds": 2.55,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -5.77,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
@@ -36622,7 +36622,7 @@
     "adjustedClosingUnderOdds": 1.85,
     "closingLineMovement": "a_favor",
     "lineAdjustedClv": -1.83,
-    "closingOddsLastAttemptAt": "2026-12-04T00:56:49.646Z",
+    "closingOddsLastAttemptAt": "2026-12-04T01:01:17.864Z",
     "closingOddsMissingReason": "linha_mudou_ate_fechamento",
     "closingOddsAvailableLines": [
       {
