@@ -2886,7 +2886,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 215.5,
+    "adjustedClosingOverOdds": 1.89,
+    "adjustedClosingUnderOdds": 1.89,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -1.56,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.368Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 215.5,
+        "price": 1.89
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|201.5|Over",
@@ -2931,7 +2944,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 214.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.87,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": 3.58,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.368Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 214.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|209.5|Over",
@@ -2976,7 +3002,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 211.5,
+    "adjustedClosingOverOdds": 1.8,
+    "adjustedClosingUnderOdds": 1.95,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -1,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.368Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 211.5,
+        "price": 1.8
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Konata Mumpfield|receptionYards|51.5|Over",
@@ -3292,14 +3331,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 44.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -8.24,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 44.5,
+        "price": 1.85
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|47.5|Over",
@@ -3344,7 +3388,23 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "clvNoVig": -16.17,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "adjustedClosingLine": 42.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -18.48,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 42.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|48.5|Over",
@@ -3389,7 +3449,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 44.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -15.7,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 44.5,
+        "price": 1.85
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Josh Downs|receptionYards|34.5|Over",
@@ -3586,14 +3659,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 16.5,
+    "adjustedClosingOverOdds": 1.86,
+    "adjustedClosingUnderOdds": 1.93,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -11.61,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 16.5,
+        "price": 1.86
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z",
+    "clvNoVig": -6.26,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Xavier Worthy|receptionYards|19.5|Over",
@@ -3639,14 +3720,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 18.5,
+    "adjustedClosingOverOdds": 1.91,
+    "adjustedClosingUnderOdds": 1.83,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -11.92,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 18.5,
+        "price": 1.91
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Xavier Worthy|receptionYards|21.5|Over",
@@ -3691,7 +3777,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 17.5,
+    "adjustedClosingOverOdds": 1.87,
+    "adjustedClosingUnderOdds": 1.87,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -19.26,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.369Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 17.5,
+        "price": 1.87
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|receptionYards|18.5|Over",
@@ -3877,17 +3976,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.85,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -8.12,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|receptionYards|13.5|Over",
@@ -3983,17 +4085,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.88,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -4.81,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|receptionYards|14.5|Over",
@@ -4038,7 +4143,23 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "clvNoVig": 1.95,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "adjustedClosingLine": 16.5,
+    "adjustedClosingOverOdds": 1.9,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -3.81,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 16.5,
+        "price": 1.9
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|receptionYards|15.5|Over",
@@ -4081,17 +4202,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.88,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -7.01,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|CJ Daniels|receptionYards|13.5|n/a",
@@ -4226,7 +4350,23 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "clvNoVig": -3.5,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "adjustedClosingLine": 11.5,
+    "adjustedClosingOverOdds": 1.86,
+    "adjustedClosingUnderOdds": 1.93,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -11.15,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 11.5,
+        "price": 1.86
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Noah Gray|receptionYards|14.5|Over",
@@ -4271,7 +4411,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 12.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -15.18,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 12.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Tutu Atwell|receptionYards|11.5|Over",
@@ -4316,7 +4469,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 7.5,
+    "adjustedClosingOverOdds": 1.89,
+    "adjustedClosingUnderOdds": 1.89,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -16.38,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 7.5,
+        "price": 1.89
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Tutu Atwell|receptionYards|12.5|Over",
@@ -4361,7 +4527,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 7.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -18.96,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 7.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Tutu Atwell|receptionYards|13.5|Over",
@@ -4406,7 +4585,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 9.5,
+    "adjustedClosingOverOdds": 1.89,
+    "adjustedClosingUnderOdds": 1.83,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -20.07,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 9.5,
+        "price": 1.89
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Konata Mumpfield|receptions|4.5|Under",
@@ -4451,7 +4643,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 3.5,
+    "adjustedClosingOverOdds": 1.93,
+    "adjustedClosingUnderOdds": 1.85,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": 56.82,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 3.5,
+        "price": 1.85
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Travis Kelce|receptions|4.5|Over",
@@ -4550,14 +4755,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 3.5,
+    "adjustedClosingOverOdds": 1.67,
+    "adjustedClosingUnderOdds": 2.15,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -4.33,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 3.5,
+        "price": 1.67
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|receptions|3.5|Over",
@@ -4759,17 +4969,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.77,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -6.88,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Xavier Worthy|receptions|2.5|Over",
@@ -4815,14 +5028,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 1.5,
+    "adjustedClosingOverOdds": 1.57,
+    "adjustedClosingUnderOdds": 2.35,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -15.2,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 1.5,
+        "price": 1.57
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "clvNoVig": -11.76,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|receptions|2.5|Over",
@@ -4918,17 +5139,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 2.52,
+    "clv": 4.76,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -1.91,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Noah Gray|receptions|1.5|n/a",
@@ -5124,7 +5348,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 70.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": 2.52,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 70.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|73.5|Under",
@@ -5169,7 +5406,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 69.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": 0.39,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 69.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|72.5|Under",
@@ -5214,7 +5464,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 70.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -3.56,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 70.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kenneth Walker III|rushYards|65.5|Over",
@@ -5400,17 +5663,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.88,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -5.81,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|rushYards|23.5|Over",
@@ -12122,14 +12388,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 215.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -5.11,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 215.5,
+        "price": 1.88
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "clvNoVig": -6.25,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|206.5|Over",
@@ -12175,14 +12449,43 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 205.5,
+    "adjustedClosingOverOdds": 1.69,
+    "adjustedClosingUnderOdds": 2.1,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -7.15,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 185.5,
+        "price": 1.4
+      },
+      {
+        "line": 195.5,
+        "price": 1.53
+      },
+      {
+        "line": 205.5,
+        "price": 1.69
+      },
+      {
+        "line": 215.5,
+        "price": 1.87
+      },
+      {
+        "line": 225.5,
+        "price": 2.1
+      },
+      {
+        "line": 235.5,
+        "price": 2.4
+      },
+      {
+        "line": 245.5,
+        "price": 2.75
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|212.5|Over",
@@ -12228,14 +12531,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 211.5,
+    "adjustedClosingOverOdds": 1.8,
+    "adjustedClosingUnderOdds": 1.95,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -3.64,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 211.5,
+        "price": 1.8
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Travis Kelce|receptionYards|47.5|Over",
@@ -12485,14 +12793,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 42.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.91,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -7.11,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 42.5,
+        "price": 1.85
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "clvNoVig": -2.72,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|43.5|Over",
@@ -12538,14 +12854,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 42.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -8.51,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 42.5,
+        "price": 1.88
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|42.5|Over",
@@ -12591,14 +12912,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 41.5,
+    "adjustedClosingOverOdds": 1.83,
+    "adjustedClosingUnderOdds": 1.9,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -9.22,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 41.5,
+        "price": 1.83
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "clvNoVig": -7.77,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Josh Downs|receptionYards|37.5|Over",
@@ -13102,17 +13431,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.88,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -6,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|receptionYards|14.5|Over",
@@ -13210,7 +13542,23 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "clvNoVig": -7.29,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 3,
+    "adjustedClosingLine": 14.5,
+    "adjustedClosingOverOdds": 1.71,
+    "adjustedClosingUnderOdds": 2.05,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -3.33,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 14.5,
+        "price": 1.71
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kenneth Walker III|receptionYards|14.5|Over",
@@ -13558,14 +13906,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 11.5,
+    "adjustedClosingOverOdds": 1.86,
+    "adjustedClosingUnderOdds": 1.93,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -7.41,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 11.5,
+        "price": 1.86
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.370Z",
+    "clvNoVig": -5.14,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|CJ Daniels|receptionYards|11.5|n/a",
@@ -13867,7 +14223,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 7.5,
+    "adjustedClosingOverOdds": 1.89,
+    "adjustedClosingUnderOdds": 1.89,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -7.15,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 7.5,
+        "price": 1.89
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Tutu Atwell|receptionYards|7.5|Over",
@@ -13913,14 +14282,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 6.5,
+    "adjustedClosingOverOdds": 1.83,
+    "adjustedClosingUnderOdds": 1.91,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -5.6,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 6.5,
+        "price": 1.83
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "clvNoVig": -4.87,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Max Klare|receptionYards|6.5|n/a",
@@ -14061,9 +14438,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 2.2,
+    "clv": 2.73,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -4.75,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Konata Mumpfield|receptions|3.5|Under",
@@ -14106,17 +14493,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.85,
+    "clv": 1.62,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -2.88,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 4
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Tyler Higbee|receptions|3.5|Under",
@@ -14159,9 +14549,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 1.68,
+    "clv": 1.79,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -3.04,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Colby Parkinson|receptions|2.5|Over",
@@ -14469,17 +14869,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.6,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -5.26,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|69.5|Under",
@@ -14522,17 +14925,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.88,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -6,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|71.5|Under",
@@ -14577,7 +14983,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 69.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -2.8,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 69.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|68.5|Under",
@@ -14622,7 +15041,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 70.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -10.43,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 70.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|70.5|Under",
@@ -14665,17 +15097,20 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente",
+    "closingOdds": 1.89,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
     "adjustedClosingLine": null,
     "adjustedClosingOverOdds": null,
     "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
+    "closingLineMovement": "neutro",
     "lineAdjustedClv": null,
     "closingOddsMissingReason": null,
     "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "closingOddsLastAttemptAt": null,
+    "clvNoVig": -5.65,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kenneth Walker III|rushYards|63.5|Over",
@@ -14864,14 +15299,22 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 38.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.91,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -6.46,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 38.5,
+        "price": 1.88
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "clvNoVig": -5.41,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 2
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|rushYards|37.5|Over",
@@ -14917,14 +15360,19 @@
     "closingOdds": null,
     "clv": null,
     "closingOddsStatus": "pendente",
-    "adjustedClosingLine": null,
-    "adjustedClosingOverOdds": null,
-    "adjustedClosingUnderOdds": null,
-    "closingLineMovement": null,
-    "lineAdjustedClv": null,
-    "closingOddsMissingReason": null,
-    "closingOddsAvailableLines": null,
-    "closingOddsLastAttemptAt": null
+    "adjustedClosingLine": 39.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.89,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -0.32,
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 39.5,
+        "price": 1.85
+      }
+    ],
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z"
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Emmett Johnson|rushYards|22.5|Over",
@@ -33301,7 +33749,44 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 219.5,
+    "adjustedClosingOverOdds": 1.53,
+    "adjustedClosingUnderOdds": 2.45,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": 1.08,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 209.5,
+        "price": 2.85
+      },
+      {
+        "line": 219.5,
+        "price": 2.45
+      },
+      {
+        "line": 229.5,
+        "price": 2.1
+      },
+      {
+        "line": 239.5,
+        "price": 1.87
+      },
+      {
+        "line": 249.5,
+        "price": 1.69
+      },
+      {
+        "line": 259.5,
+        "price": 1.54
+      },
+      {
+        "line": 269.5,
+        "price": 1.43
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Patrick Mahomes|passYards|225.5|Over",
@@ -33481,7 +33966,44 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 269.5,
+    "adjustedClosingOverOdds": 2.7,
+    "adjustedClosingUnderOdds": 1.43,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -9.81,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 209.5,
+        "price": 1.4
+      },
+      {
+        "line": 219.5,
+        "price": 1.53
+      },
+      {
+        "line": 229.5,
+        "price": 1.69
+      },
+      {
+        "line": 239.5,
+        "price": 1.87
+      },
+      {
+        "line": 249.5,
+        "price": 2.1
+      },
+      {
+        "line": 259.5,
+        "price": 2.4
+      },
+      {
+        "line": 269.5,
+        "price": 2.7
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Patrick Mahomes|passYards|275.5|Over",
@@ -33526,7 +34048,44 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 269.5,
+    "adjustedClosingOverOdds": 2.7,
+    "adjustedClosingUnderOdds": 1.43,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -18,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 209.5,
+        "price": 1.4
+      },
+      {
+        "line": 219.5,
+        "price": 1.53
+      },
+      {
+        "line": 229.5,
+        "price": 1.69
+      },
+      {
+        "line": 239.5,
+        "price": 1.87
+      },
+      {
+        "line": 249.5,
+        "price": 2.1
+      },
+      {
+        "line": 259.5,
+        "price": 2.4
+      },
+      {
+        "line": 269.5,
+        "price": 2.7
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|216.5|Over",
@@ -33616,7 +34175,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 214.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.87,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -5.36,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 214.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|186.5|Under",
@@ -33661,7 +34233,44 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 185.5,
+    "adjustedClosingOverOdds": 1.4,
+    "adjustedClosingUnderOdds": 2.85,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -4.89,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 185.5,
+        "price": 2.85
+      },
+      {
+        "line": 195.5,
+        "price": 2.45
+      },
+      {
+        "line": 205.5,
+        "price": 2.1
+      },
+      {
+        "line": 215.5,
+        "price": 1.87
+      },
+      {
+        "line": 225.5,
+        "price": 1.69
+      },
+      {
+        "line": 235.5,
+        "price": 1.54
+      },
+      {
+        "line": 245.5,
+        "price": 1.42
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|196.5|Under",
@@ -33706,7 +34315,44 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 195.5,
+    "adjustedClosingOverOdds": 1.53,
+    "adjustedClosingUnderOdds": 2.45,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -4.71,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 185.5,
+        "price": 2.85
+      },
+      {
+        "line": 195.5,
+        "price": 2.45
+      },
+      {
+        "line": 205.5,
+        "price": 2.1
+      },
+      {
+        "line": 215.5,
+        "price": 1.87
+      },
+      {
+        "line": 225.5,
+        "price": 1.69
+      },
+      {
+        "line": 235.5,
+        "price": 1.54
+      },
+      {
+        "line": 245.5,
+        "price": 1.42
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Matthew Stafford|passYards|226.5|Over",
@@ -33886,7 +34532,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 37.5,
+    "adjustedClosingOverOdds": 1.5,
+    "adjustedClosingUnderOdds": 2.5,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -2.65,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 37.5,
+        "price": 2.5
+      },
+      {
+        "line": 42.5,
+        "price": 2.15
+      },
+      {
+        "line": 47.5,
+        "price": 1.87
+      },
+      {
+        "line": 52.5,
+        "price": 1.69
+      },
+      {
+        "line": 57.5,
+        "price": 1.54
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Travis Kelce|receptionYards|43.5|Over",
@@ -34291,7 +34966,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 55.5,
+    "adjustedClosingOverOdds": 2.5,
+    "adjustedClosingUnderOdds": 1.5,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -6.61,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 35.5,
+        "price": 1.53
+      },
+      {
+        "line": 40.5,
+        "price": 1.69
+      },
+      {
+        "line": 45.5,
+        "price": 1.91
+      },
+      {
+        "line": 50.5,
+        "price": 2.15
+      },
+      {
+        "line": 55.5,
+        "price": 2.5
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|34.5|Under",
@@ -34336,7 +35040,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 32.5,
+    "adjustedClosingOverOdds": 1.45,
+    "adjustedClosingUnderOdds": 2.65,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -5.29,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 32.5,
+        "price": 2.65
+      },
+      {
+        "line": 37.5,
+        "price": 2.2
+      },
+      {
+        "line": 42.5,
+        "price": 1.91
+      },
+      {
+        "line": 47.5,
+        "price": 1.69
+      },
+      {
+        "line": 52.5,
+        "price": 1.56
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|39.5|Over",
@@ -34381,7 +35114,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 37.5,
+    "adjustedClosingOverOdds": 1.62,
+    "adjustedClosingUnderOdds": 2.2,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -7.12,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 32.5,
+        "price": 1.45
+      },
+      {
+        "line": 37.5,
+        "price": 1.62
+      },
+      {
+        "line": 42.5,
+        "price": 1.83
+      },
+      {
+        "line": 47.5,
+        "price": 2.1
+      },
+      {
+        "line": 52.5,
+        "price": 2.35
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|49.5|Over",
@@ -34426,7 +35188,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 47.5,
+    "adjustedClosingOverOdds": 2.1,
+    "adjustedClosingUnderOdds": 1.69,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -9.78,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 32.5,
+        "price": 1.45
+      },
+      {
+        "line": 37.5,
+        "price": 1.62
+      },
+      {
+        "line": 42.5,
+        "price": 1.83
+      },
+      {
+        "line": 47.5,
+        "price": 2.1
+      },
+      {
+        "line": 52.5,
+        "price": 2.35
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptionYards|54.5|Over",
@@ -34516,7 +35307,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 29.5,
+    "adjustedClosingOverOdds": 1.47,
+    "adjustedClosingUnderOdds": 2.6,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -15.44,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 29.5,
+        "price": 2.6
+      },
+      {
+        "line": 34.5,
+        "price": 2.15
+      },
+      {
+        "line": 39.5,
+        "price": 1.87
+      },
+      {
+        "line": 44.5,
+        "price": 1.67
+      },
+      {
+        "line": 49.5,
+        "price": 1.53
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Josh Downs|receptionYards|31.5|Over",
@@ -34831,7 +35651,23 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "clvNoVig": -4.75,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 3,
+    "adjustedClosingLine": 12.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -1.4,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 12.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Max Klare|receptionYards|7.5|n/a",
@@ -34919,9 +35755,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 1.89,
+    "clv": -0.53,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -7.52,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Rashee Rice|receptions|3.5|Over",
@@ -34964,9 +35810,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 1.68,
+    "clv": -7.14,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -11.56,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|receptions|2.5|Over",
@@ -35054,9 +35910,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 2.2,
+    "clv": 4.55,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -0.41,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 5,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|67.5|Under",
@@ -35101,7 +35967,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 70.5,
+    "adjustedClosingOverOdds": 1.85,
+    "adjustedClosingUnderOdds": 1.88,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -12.02,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 70.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|50.5|Over",
@@ -35234,9 +36113,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 2.4,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -6.19,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Blake Corum|rushYards|90.5|Over",
@@ -35279,9 +36168,19 @@
     "hasModelProb": true,
     "validForCalibration": true,
     "invalidReason": null,
-    "closingOdds": null,
-    "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOdds": 3.2,
+    "clv": 0,
+    "closingOddsStatus": "capturada",
+    "clvNoVig": -6.05,
+    "closingNoVigSource": "consensus_us",
+    "closingNoVigNCasas": 1,
+    "closingOddsMissingReason": null,
+    "closingOddsAvailableLines": null,
+    "adjustedClosingLine": null,
+    "adjustedClosingOverOdds": null,
+    "adjustedClosingUnderOdds": null,
+    "closingLineMovement": "neutro",
+    "lineAdjustedClv": null
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kenneth Walker III|rushYards|62.5|Over",
@@ -35416,7 +36315,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 51.5,
+    "adjustedClosingOverOdds": 1.48,
+    "adjustedClosingUnderOdds": 2.55,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -5.77,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 51.5,
+        "price": 2.55
+      },
+      {
+        "line": 56.5,
+        "price": 2.15
+      },
+      {
+        "line": 59.5,
+        "price": 1.87
+      },
+      {
+        "line": 66.5,
+        "price": 1.67
+      },
+      {
+        "line": 71.5,
+        "price": 1.53
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kenneth Walker III|rushYards|57.5|Over",
@@ -35551,7 +36479,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 28.5,
+    "adjustedClosingOverOdds": 1.4,
+    "adjustedClosingUnderOdds": 2.85,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -5.19,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 28.5,
+        "price": 2.85
+      },
+      {
+        "line": 33.5,
+        "price": 2.25
+      },
+      {
+        "line": 38.5,
+        "price": 1.87
+      },
+      {
+        "line": 43.5,
+        "price": 1.62
+      },
+      {
+        "line": 48.5,
+        "price": 1.45
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|rushYards|34.5|Under",
@@ -35596,7 +36553,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 33.5,
+    "adjustedClosingOverOdds": 1.61,
+    "adjustedClosingUnderOdds": 2.25,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -4.62,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 28.5,
+        "price": 2.85
+      },
+      {
+        "line": 33.5,
+        "price": 2.25
+      },
+      {
+        "line": 38.5,
+        "price": 1.87
+      },
+      {
+        "line": 43.5,
+        "price": 1.62
+      },
+      {
+        "line": 48.5,
+        "price": 1.45
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|rushYards|44.5|Over",
@@ -35641,7 +36627,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 43.5,
+    "adjustedClosingOverOdds": 2.2,
+    "adjustedClosingUnderOdds": 1.62,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -8.27,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 28.5,
+        "price": 1.4
+      },
+      {
+        "line": 33.5,
+        "price": 1.61
+      },
+      {
+        "line": 38.5,
+        "price": 1.87
+      },
+      {
+        "line": 43.5,
+        "price": 2.2
+      },
+      {
+        "line": 48.5,
+        "price": 2.65
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Kyren Williams|rushYards|49.5|Over",
@@ -35686,7 +36701,36 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 48.5,
+    "adjustedClosingOverOdds": 2.65,
+    "adjustedClosingUnderOdds": 1.45,
+    "closingLineMovement": "contra",
+    "lineAdjustedClv": -8.7,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 28.5,
+        "price": 1.4
+      },
+      {
+        "line": 33.5,
+        "price": 1.61
+      },
+      {
+        "line": 38.5,
+        "price": 1.87
+      },
+      {
+        "line": 43.5,
+        "price": 2.2
+      },
+      {
+        "line": 48.5,
+        "price": 2.65
+      }
+    ]
   },
   {
     "_key": "06e52a676b516186989e3b181a37c8a7|Patrick Mahomes|rushYards|8.5|Over",
@@ -35731,7 +36775,20 @@
     "invalidReason": null,
     "closingOdds": null,
     "clv": null,
-    "closingOddsStatus": "pendente"
+    "closingOddsStatus": "pendente",
+    "adjustedClosingLine": 10.5,
+    "adjustedClosingOverOdds": 1.88,
+    "adjustedClosingUnderOdds": 1.85,
+    "closingLineMovement": "a_favor",
+    "lineAdjustedClv": -1.83,
+    "closingOddsLastAttemptAt": "2026-12-04T00:40:48.371Z",
+    "closingOddsMissingReason": "linha_mudou_ate_fechamento",
+    "closingOddsAvailableLines": [
+      {
+        "line": 10.5,
+        "price": 1.88
+      }
+    ]
   },
   {
     "_key": "c94419ba8fb818fc36a5b21b526aab75|Jared Goff|passYards|257.5|Over",
