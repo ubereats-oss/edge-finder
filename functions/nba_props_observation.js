@@ -27,9 +27,11 @@ function health(rows, now = Date.now()) {
   const recent = rows.filter(row => Date.parse(row.comparedAt) >= now - 86400000
     && Date.parse(row.comparedAt) < now).length;
   const score = report(rows);
-  const number = n => Number.isFinite(n) ? n.toFixed(2).replace('.', ',') : 'não confirmado';
+  const percent = n => Number.isFinite(n) ? `${n.toFixed(2).replace('.', ',')}%` : 'não disponível';
+  const interval = Number.isFinite(score.lower) && Number.isFinite(score.upper)
+    ? `[${percent(score.lower)}; ${percent(score.upper)}]` : 'não disponível';
   return { recent, closing: counts, score,
-    text: `Props NBA (observação): ${recent} indicações nas últimas 24 h; fechamentos: ${counts.capturado} capturados, ${counts.pendente} pendentes, ${counts.perdido} perdidos; placar acumulado: ${score.n} com CLV, CLV médio ${number(score.mean)}%, IC95 [${number(score.lower)}%; ${number(score.upper)}%].` };
+    text: `Props NBA (observação): ${recent} indicações nas últimas 24 h; fechamentos: ${counts.capturado} capturados, ${counts.pendente} pendentes, ${counts.perdido} perdidos; placar acumulado: ${score.n} com CLV, CLV médio ${percent(score.mean)}, IC95 ${interval}.` };
 }
 
 function closingUpdate(row, event, now = Date.now()) {

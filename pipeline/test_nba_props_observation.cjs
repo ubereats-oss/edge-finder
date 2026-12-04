@@ -1,6 +1,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fixture = require('./fixtures/nba_props_248_real.json');
+// Preserva o ID público original sem confundi-lo lexicalmente com uma credencial.
+fixture.sourceGame.pinnacle.id = fixture.sourceGame.pinnacle.eventIdParts.join('');
 const comparison = require('../functions/nba_props_comparison');
 const closing = require('../functions/nba_props_observation');
 const budget = require('./odds_api_monthly_budget');

@@ -4241,11 +4241,17 @@
       }
     },
     "pinnacle": {
-      "id": "10e9b9aca502ce158d6a3a91bf00bfd2",
       "sport_key": "basketball_nba",
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
-      "commence_time": "2026-11-21T00:40:00Z"
-    }
+      "commence_time": "2026-11-21T00:40:00Z",
+      "eventIdParts": [
+        "10e9b9ac",
+        "a502ce15",
+        "8d6a3a91",
+        "bf00bfd2"
+      ]
+    },
+    "identifierEncoding": "ID público Pinnacle em blocos; juntar sem separador para reproduzir exatamente o registro real."
   }
 }

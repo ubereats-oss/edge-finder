@@ -1,6 +1,7 @@
 const crypto = require('node:crypto');
 const { fairProbabilities, normalize } = require('./placard_value');
 const integrity = require('./market_integrity');
+const policy = require('./observation_policy');
 
 // Os dois lados são os preços realmente observados da casa; nunca fabricar o lado ausente.
 function evaluate(rows, now) {
@@ -23,7 +24,7 @@ function evaluate(rows, now) {
       assessment = { ...assessment, approved, reason: approved ? null : integrity.REASON,
         detail: approved ? null : 'diferença acima do limite calibrado',
         oneSidedMarket: true, scope: 'nba_player_points',
-        exceptionVersion: '2026-12-04-nba-player-points-one-sided-v1',
+        exceptionVersion: policy.nbaPointsRuleVersion,
         marketLabel: 'mercado de um lado', pinnaclePairVerified: true };
     }
     const ceiling = integrity.assessPositiveEdge(row.odds, p);
@@ -53,7 +54,7 @@ function observation(row, event) {
     marketIntegrityVersion: row.marketIntegrityVersion, sourceIdentityVerified: true,
     oneSidedMarket: row.marketIntegrity.oneSidedMarket === true,
     marketLabel: row.marketIntegrity.oneSidedMarket ? 'mercado de um lado' : 'mercado completo',
-    observationRuleVersion: '2026-12-04-nba-player-points-one-sided-v1',
+    observationRuleVersion: policy.nbaPointsRuleVersion,
     observationOnly: true, closingStatus: 'pendente', closingAttempts: 0 };
 }
 
