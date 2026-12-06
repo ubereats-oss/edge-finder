@@ -192,6 +192,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
+          fetch-depth: 2
           persist-credentials: false
 
       - name: Set up Google Cloud SDK
@@ -202,6 +203,7 @@ jobs:
       - name: Validate Functions deployment
         run: bash scripts/deploy_firebase_quietly.sh functions
         env:
+          EDGE_VERIFIED_DEPENDENCY_HEAD: ${{ vars.EDGE_VERIFIED_DEPENDENCY_HEAD }}
           EDGE_WIF_PROVIDER: ${{ secrets.EDGE_WIF_PROVIDER }}
           EDGE_DEPLOY_SERVICE_ACCOUNT: ${{ secrets.EDGE_DEPLOY_SERVICE_ACCOUNT }}
           EDGE_FIREBASE_PROJECT: ${{ secrets.EDGE_FIREBASE_PROJECT }}
