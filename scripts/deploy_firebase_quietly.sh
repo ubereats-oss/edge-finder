@@ -16,6 +16,27 @@ mode=$1
   export GOOGLE_APPLICATION_CREDENTIALS="$scratch/oidc.json"
   export CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE="$GOOGLE_APPLICATION_CREDENTIALS"
   mkdir "$scratch/checkout"
+  expected_source_commit=$GITHUB_SHA
+  verify_existing=0
+  if [[ "$mode" == functions && "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/main ]]; then
+    before=$(node -e 'process.stdout.write(JSON.parse(require("node:fs").readFileSync(process.env.GITHUB_EVENT_PATH, "utf8")).before || "")')
+    released_tree=$(git rev-parse HEAD:functions)
+    merged_candidate=$(git rev-parse --verify HEAD^2 2>/dev/null || true)
+    if [[ "$before" == b8112f894b366fb8ce65b410fd5917da6f2c26ea && "$released_tree" == 93f966822d4959351724a144737c2d2378f4d754 ]] ||
+       [[ -n "${EDGE_VERIFIED_DEPENDENCY_HEAD:-}" && "$merged_candidate" == "$EDGE_VERIFIED_DEPENDENCY_HEAD" ]]; then
+      [[ "$before" == b8112f894b366fb8ce65b410fd5917da6f2c26ea && "$released_tree" == 93f966822d4959351724a144737c2d2378f4d754 ]]
+      case "$EDGE_FUNCTIONS" in
+        closingOddsScheduler,syncOddsBr|syncOddsBr,closingOddsScheduler) ;;
+        *) exit 1 ;;
+      esac
+      read -r current_parent first_parent merged_head extra <<< "$(git rev-list --parents -n1 "$GITHUB_SHA")"
+      [[ "$current_parent" == "$GITHUB_SHA" && "$first_parent" == b8112f894b366fb8ce65b410fd5917da6f2c26ea && -z "$extra" ]]
+      [[ "${EDGE_VERIFIED_DEPENDENCY_HEAD:-}" =~ ^[0-9a-f]{40}$ && "$merged_head" == "$EDGE_VERIFIED_DEPENDENCY_HEAD" ]]
+      expected_source_commit=1fa6e3f091138f74b7546217a4431c4a78b81783
+      verify_existing=1
+      git ls-tree -r --name-only HEAD functions > "$scratch/function-paths"
+    fi
+  fi
   git archive HEAD | tar -x -C "$scratch/checkout"
   cd "$scratch/checkout"
 
@@ -23,7 +44,7 @@ mode=$1
     rules) target=firestore:rules ;;
     functions)
       target="$EDGE_FIREBASE_ONLY"
-      printf '%s\n' "$GITHUB_SHA" > functions/.deploy_commit
+      printf '%s\n' "$expected_source_commit" > functions/.deploy_commit
       npm --prefix functions ci
       ;;
     *) exit 1 ;;
@@ -41,7 +62,9 @@ mode=$1
     --credential-source-type=json --credential-source-field-name=value \
     --output-file="$GOOGLE_APPLICATION_CREDENTIALS"
 
-  npx -y firebase-tools@latest deploy --non-interactive --project "$EDGE_FIREBASE_PROJECT" --only "$target"
+  if [[ "$verify_existing" -eq 0 ]]; then
+    npx -y firebase-tools@latest deploy --non-interactive --project "$EDGE_FIREBASE_PROJECT" --only "$target"
+  fi
 
   if [[ "$mode" == functions ]]; then
     IFS=',' read -ra functions <<< "$EDGE_FUNCTIONS"
@@ -51,13 +74,34 @@ mode=$1
         --region="$EDGE_FUNCTIONS_REGION" --project="$EDGE_FIREBASE_PROJECT" --format=json |
         node -e '
           const doc = JSON.parse(require("node:fs").readFileSync(0, "utf8"));
-          const source = doc.buildConfig.sourceProvenance.resolvedStorageSource;
-          if (!source.bucket || !source.object || !source.generation) process.exit(1);
+          const source = doc.buildConfig.sourceProvenance?.resolvedStorageSource;
+          if (doc.state !== "ACTIVE" || !source?.bucket || !source.object || !source.generation) process.exit(1);
           process.stdout.write("gs://" + source.bucket + "/" + source.object + "#" + source.generation);
         ')
       gcloud --quiet storage cp "$source_uri" "$scratch/source.zip"
       deployed_sha=$(unzip -p "$scratch/source.zip" .deploy_commit | tr -d '\r\n')
-      [[ "$deployed_sha" == "$GITHUB_SHA" ]]
+      [[ "$deployed_sha" == "$expected_source_commit" ]]
+      if [[ "$verify_existing" -eq 1 ]]; then
+        python3 - "$scratch/source.zip" "$scratch/function-paths" <<'PY'
+from pathlib import Path, PurePosixPath
+from sys import argv
+from zipfile import ZipFile
+manifest = Path(argv[2]).read_text(encoding="utf-8").splitlines()
+assert len(manifest) == len(set(manifest)) and all(x.startswith("functions/") for x in manifest)
+expected = {x.removeprefix("functions/"): Path(x).read_bytes() for x in manifest}
+expected[".deploy_commit"] = Path("functions/.deploy_commit").read_bytes()
+with ZipFile(argv[1]) as src:
+    observed = {}
+    for entry in src.infolist():
+        if entry.is_dir():
+            continue
+        path = entry.filename.removeprefix("source/")
+        parts = PurePosixPath(path).parts
+        assert path and not path.startswith("/") and ".." not in parts and path not in observed
+        observed[path] = src.read(entry)
+    assert observed == expected
+PY
+      fi
     done
   fi
 ) >/dev/null 2>&1
