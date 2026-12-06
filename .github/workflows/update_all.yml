@@ -52,18 +52,18 @@ jobs:
         if: steps.season.outputs.in_season == 'false' && github.event_name == 'schedule'
         run: echo "NBA fora de temporada (mai-set) — pulando." && exit 0
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
         with:
           path: ~/.npm
@@ -118,7 +118,7 @@ jobs:
             [ -f "$f" ] && cp "$f" /tmp/nba-out/odds_history/ || true
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
         with:
           name: nba-out
@@ -150,18 +150,18 @@ jobs:
         if: steps.season.outputs.in_season == 'false' && github.event_name == 'schedule'
         run: echo "MLB fora de temporada (nov-fev) — pulando." && exit 0
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
         with:
           path: ~/.npm
@@ -215,7 +215,7 @@ jobs:
             [ -f "$f" ] && cp "$f" /tmp/mlb-out/odds_history/ || true
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
         with:
           name: mlb-out
@@ -247,18 +247,18 @@ jobs:
         if: steps.season.outputs.in_season == 'false' && github.event_name == 'schedule'
         run: echo "NHL fora de temporada (jun-set) — pulando." && exit 0
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
         with:
           path: ~/.npm
@@ -315,7 +315,7 @@ jobs:
             [ -f "$f" ] && cp "$f" /tmp/nhl-out/odds_history/ || true
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
         with:
           name: nhl-out
@@ -349,18 +349,18 @@ jobs:
         if: steps.season.outputs.in_season == 'false' && github.event_name == 'schedule'
         run: echo "NFL fora de temporada (mar-ago) — pulando." && exit 0
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nfl'
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nfl'
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nfl'
         with:
           path: ~/.npm
@@ -419,7 +419,7 @@ jobs:
             [ -f "$f" ] && cp "$f" /tmp/nfl-out/odds_history/ || true
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nfl'
         with:
           name: nfl-out
@@ -440,16 +440,16 @@ jobs:
     if: false
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.npm
           key: npm-axios-${{ runner.os }}
@@ -477,7 +477,7 @@ jobs:
             [ -f "$f" ] && cp "$f" /tmp/tennis-out/ || true
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: tennis-out
           path: /tmp/tennis-out/
@@ -490,16 +490,16 @@ jobs:
     if: always() && needs.nfl.result == 'success'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           token: ${{ secrets.GH_PAT }}
           persist-credentials: true
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24'
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.npm
           key: npm-firebase-${{ runner.os }}
@@ -508,7 +508,7 @@ jobs:
 
       - name: Baixar artefatos NBA
         if: false
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: nba-out
           path: /tmp/nba-out/
@@ -517,7 +517,7 @@ jobs:
 
       - name: Baixar artefatos MLB
         if: false
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: mlb-out
           path: /tmp/mlb-out/
@@ -526,7 +526,7 @@ jobs:
 
       - name: Baixar artefatos NHL
         if: false
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: nhl-out
           path: /tmp/nhl-out/
@@ -534,7 +534,7 @@ jobs:
         continue-on-error: true
 
       - name: Baixar artefatos NFL
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: nfl-out
           path: /tmp/nfl-out/
@@ -543,7 +543,7 @@ jobs:
 
       - name: Baixar artefatos Tênis
         if: false
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: tennis-out
           path: /tmp/tennis-out/
