@@ -1,13 +1,17 @@
 const https = require('https');
+const { loadEnvFileIfPresent } = require('./pipeline/odds_api_client');
+const { requireArcadiaApiKey } = require('./pipeline/arcadia_api_key');
 
-function get(url) {
+loadEnvFileIfPresent();
+
+function get(url, apiKey) {
   return new Promise((res, rej) => {
     https.get(url, {
       headers: {
         'User-Agent': 'Mozilla/5.0',
         'Accept': 'application/json',
         'Origin': 'https://www.pinnacle.com',
-        'x-api-key': 'CmX2KcMrXuFmNg6YFbmTxE0y9CblvR'
+        'x-api-key': apiKey
       }
     }, r => {
       let d = '';
@@ -18,13 +22,14 @@ function get(url) {
 }
 
 async function main() {
+  const apiKey = requireArcadiaApiKey();
   // NBA = sport 4, buscar leagues
-  const leagues = await get('https://guest.api.arcadia.pinnacle.com/0.1/sports/4/leagues?all=false');
+  const leagues = await get('https://guest.api.arcadia.pinnacle.com/0.1/sports/4/leagues?all=false', apiKey);
   const nba = leagues.find(l => l.name.toLowerCase().includes('nba'));
   console.log('NBA league:', nba?.id, nba?.name);
 
   // Buscar matchups da NBA
-  const matchups = await get(`https://guest.api.arcadia.pinnacle.com/0.1/leagues/${nba.id}/matchups`);
+  const matchups = await get(`https://guest.api.arcadia.pinnacle.com/0.1/leagues/${nba.id}/matchups`, apiKey);
   console.log(`\nMatchups encontrados: ${matchups.length}`);
   
   // Filtrar Toronto vs Cleveland (jogo que apostamos)
@@ -39,4 +44,7 @@ async function main() {
   }
 }
 
-main().catch(console.error);
+main().catch(error => {
+  console.error(error.message);
+  process.exitCode = 1;
+});

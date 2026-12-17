@@ -25,6 +25,8 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  firebase_auth_platform_interface: ^7.7.3
+  firebase_core_platform_interface: ^6.0.3
 
 flutter:
   uses-material-design: true

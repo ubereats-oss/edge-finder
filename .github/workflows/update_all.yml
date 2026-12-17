@@ -97,6 +97,8 @@ jobs:
       - run: node pipeline/get_nba_player_teams.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
       - run: node pipeline/get_nba_props_br.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
       - run: node pipeline/model_nba_props_br.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nba'
@@ -194,6 +196,8 @@ jobs:
       - run: node pipeline/get_mlb_player_teams.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
       - run: node pipeline/get_mlb_props.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
       - run: node pipeline/model_mlb_props.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'mlb'
@@ -298,6 +302,8 @@ jobs:
       - run: node pipeline/get_nhl_player_stats.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
       - run: node pipeline/get_nhl_props.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'
       - run: node pipeline/model_nhl_props.js
         if: steps.season.outputs.in_season == 'true' || github.event.inputs.sports == 'nhl'

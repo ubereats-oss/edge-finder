@@ -59,6 +59,8 @@ jobs:
       - run: node pipeline/get_mlb_injuries.js
       - run: node pipeline/get_mlb_player_teams.js
       - run: node pipeline/get_mlb_props.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
       - run: node pipeline/model_mlb_props.js
       - run: node pipeline/get_mlb_odds.js
       - run: node pipeline/model_mlb.js

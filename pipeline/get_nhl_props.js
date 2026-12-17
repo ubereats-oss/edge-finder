@@ -1,11 +1,12 @@
 const axios = require('axios');
 const fs = require('fs');
+const { requireArcadiaApiKey } = require('./arcadia_api_key');
 const { createOddsApiClient, loadEnvFileIfPresent } = require('./odds_api_client');
 
 loadEnvFileIfPresent();
 let oddsApi;
 
-const ARCADIA_KEY = 'CmX2KcMrXuFmNg6YFbmTxE0y9CblvR';
+const ARCADIA_KEY = requireArcadiaApiKey();
 
 async function fetchPinnacleMatchups(leagueId) {
   const url = `https://guest.api.arcadia.pinnacle.com/0.1/leagues/${leagueId}/matchups`;

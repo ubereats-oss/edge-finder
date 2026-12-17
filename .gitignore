@@ -25,9 +25,6 @@ build/
 *.txt
 .local_logs/
 
-# Ambiente
-.env
-
 # IDEs
 .idea/
 .vscode/
@@ -42,9 +39,14 @@ LOG_ATIVIDADES.md
 relatorio_*.md
 prompt_claude_chrome_sync_br.md
 Apostas App*.xlsx
+repomix-output.xml
 repomix-output*
 odds_app.xml
 odds_app_*.xml
+/*.xml
+.env
+*serviceAccount*.json
+*service-account*.json
 /export_js_root.js
 /exportar_codigo.py
 exported_code/

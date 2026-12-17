@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:http/http.dart' as http;
 
 /// Resultado de [EdgeEvaluatorService.diagnoseEmptyPool] — usado pela tela
@@ -689,12 +690,11 @@ class EdgeEvaluatorService {
 
   static Future<List<Map<String, dynamic>>> rankWithGemini(
     List<Map<String, dynamic>> props,
-    String apiKey,
     String sport,
   ) async {
-    if (apiKey.isEmpty) {
-      throw Exception(
-          'Chave Gemini não configurada. Acesse Configurações para adicionar.');
+    final token = await FirebaseAuth.instance.currentUser?.getIdToken();
+    if (token == null || token.isEmpty) {
+      throw Exception('Entre na sua conta para usar a avaliação por IA.');
     }
 
     final top = rankLocal(props).take(20).toList();
@@ -774,64 +774,37 @@ REGRAS OBRIGATÓRIAS:
 Retorne SOMENTE JSON:
 [{"id":"...","rank":1,"aiProbability":75.5,"justificativa":"análise citando fato externo (max 200 chars)","contextStatus":"positive","contextConfirmed":true,"contextReason":"motivo curto","externalFact":"fato verificado ou 'sem validação de contexto'"},...]''';
 
-    final url =
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=$apiKey';
+    final res = await http
+        .post(
+          Uri.https(
+            'southamerica-east1-odds-app-edge.cloudfunctions.net',
+            '/evaluateEdgeWithGemini',
+          ),
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer $token',
+          },
+          body: jsonEncode({'prompt': promptText}),
+        )
+        .timeout(const Duration(seconds: 55));
 
-    final res = await http.post(
-      Uri.parse(url),
-      headers: {'Content-Type': 'application/json'},
-      body: jsonEncode({
-        'contents': [
-          {
-            'role': 'user',
-            'parts': [
-              {'text': promptText}
-            ]
-          }
-        ],
-        'tools': [
-          {'google_search': {}}
-        ],
-        'tool_config': {
-          'function_calling_config': {'mode': 'ANY'},
-        },
-        'generationConfig': {
-          'temperature': 0.2,
-          'maxOutputTokens': 4096,
-        },
-      }),
-    );
-
+    if (res.statusCode == 401 || res.statusCode == 403) {
+      throw Exception('Sua sessão não tem acesso à avaliação por IA.');
+    }
+    if (res.statusCode == 429) {
+      throw Exception('Limite da avaliação por IA atingido. Tente mais tarde.');
+    }
     if (res.statusCode != 200) {
-      final err = jsonDecode(res.body) as Map<String, dynamic>;
-      final msg =
-          (err['error'] as Map?)?['message'] ?? 'Erro ${res.statusCode}';
-      throw Exception('Erro Gemini: $msg');
+      throw Exception('Avaliação por IA indisponível. Use o ranking local.');
     }
 
     final body = jsonDecode(res.body) as Map<String, dynamic>;
-    final candidates = body['candidates'] as List?;
-    final firstCandidate = candidates?.isNotEmpty == true
-        ? candidates!.first as Map<String, dynamic>
-        : <String, dynamic>{};
-
-    final rawText = ((firstCandidate['content'] as Map?)?['parts'] as List?)
-            ?.first is Map
-        ? ((firstCandidate['content'] as Map)['parts'][0]['text'] as String? ??
-            '')
-        : '';
-
-    final grounding =
-        firstCandidate['groundingMetadata'] as Map<String, dynamic>?;
-    final groundingChunks = grounding?['groundingChunks'] as List? ?? [];
-    final webQueries = grounding?['webSearchQueries'] as List? ?? [];
-    final hasGrounding = groundingChunks.isNotEmpty || webQueries.isNotEmpty;
+    final rawText = body['text'] as String? ?? '';
+    final hasGrounding = body['grounded'] == true;
 
     final rankings = _parseJsonList(rawText);
     if (rankings == null) {
-      final preview =
-          rawText.length > 200 ? rawText.substring(0, 200) : rawText;
-      throw Exception('Resposta Gemini inválida. Prévia: $preview');
+      throw Exception('A avaliação por IA retornou uma resposta inválida.');
     }
 
     final result = <Map<String, dynamic>>[];
