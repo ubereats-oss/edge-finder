@@ -14,13 +14,9 @@ class SettingsScreen extends StatefulWidget {
 
 class _SettingsScreenState extends State<SettingsScreen> {
   final _controller = TextEditingController();
-  final _geminiController = TextEditingController();
   final _rootPathController = TextEditingController();
   double _banca = 0;
   bool _saved = false;
-  bool _geminiSaved = false;
-  bool _geminiObscure = true;
-  bool _hasGeminiKey = false;
   bool _rootPathSaved = false;
   bool _syncRunning = false;
 
@@ -36,9 +32,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     setState(() {
       _banca = value;
       _controller.text = value > 0 ? value.toStringAsFixed(2) : '';
-      // Campo da chave Gemini começa sempre vazio — nunca pré-preenche nem
-      // exibe a chave já salva, só indica se existe uma (ver _hasGeminiKey).
-      _hasGeminiKey = PrefsService.hasGeminiKey();
       _rootPathController.text = rootPath;
     });
   }
@@ -60,19 +53,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     });
     Future.delayed(const Duration(seconds: 2), () {
       if (mounted) setState(() => _saved = false);
-    });
-  }
-
-  void _saveGeminiKey() {
-    final value = _geminiController.text.trim();
-    PrefsService.setGeminiKey(value);
-    setState(() {
-      _geminiSaved = true;
-      _hasGeminiKey = value.isNotEmpty;
-      _geminiController.clear();
-    });
-    Future.delayed(const Duration(seconds: 2), () {
-      if (mounted) setState(() => _geminiSaved = false);
     });
   }
 
@@ -178,7 +158,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   void dispose() {
     _controller.dispose();
-    _geminiController.dispose();
     _rootPathController.dispose();
     super.dispose();
   }
@@ -283,77 +262,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ),
             ),
           ],
-
-          // ── Gemini AI ──────────────────────────────────────────────────
-          const SizedBox(height: 40),
-          _sectionLabel('GEMINI AI'),
-          const SizedBox(height: 8),
-          const Text(
-            'Chave gratuita em aistudio.google.com › Get API key',
-            style: TextStyle(color: Color(0xFF666666), fontSize: 12),
-          ),
-          const SizedBox(height: 16),
-          _inputBox(
-            child: Row(
-              children: [
-                Expanded(
-                  child: TextField(
-                    controller: _geminiController,
-                    obscureText: _geminiObscure,
-                    style: const TextStyle(color: Colors.white, fontSize: 14),
-                    decoration: const InputDecoration(
-                      border: InputBorder.none,
-                      hintText: 'AIzaSy...',
-                      hintStyle: TextStyle(color: Color(0xFF444455)),
-                    ),
-                  ),
-                ),
-                IconButton(
-                  icon: Icon(
-                    _geminiObscure
-                        ? Icons.visibility_off_outlined
-                        : Icons.visibility_outlined,
-                    color: const Color(0xFF555577),
-                    size: 20,
-                  ),
-                  onPressed: () =>
-                      setState(() => _geminiObscure = !_geminiObscure),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            _hasGeminiKey
-                ? '✓ Chave salva. Deixe em branco e salve pra remover.'
-                : 'Nenhuma chave salva — avaliação por IA fica indisponível.',
-            style: TextStyle(
-              color: _hasGeminiKey
-                  ? const Color(0xFF4CAF50)
-                  : const Color(0xFF666666),
-              fontSize: 12,
-            ),
-          ),
-          const SizedBox(height: 16),
-          SizedBox(
-            width: double.infinity,
-            child: ElevatedButton(
-              onPressed: _saveGeminiKey,
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF7C4DFF),
-                padding: const EdgeInsets.symmetric(vertical: 16),
-                shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(12)),
-              ),
-              child: Text(
-                _geminiSaved ? '✓ Salvo' : 'Salvar chave Gemini',
-                style: const TextStyle(
-                    color: Colors.white,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 16),
-              ),
-            ),
-          ),
 
           // ── Caminho do projeto ─────────────────────────────────────────
           const SizedBox(height: 40),

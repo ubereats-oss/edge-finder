@@ -105,6 +105,8 @@ jobs:
       - name: Atualizar props BR (NBA)
         if: ${{ github.event.inputs.sport == 'nba_br' || github.event.inputs.sport == 'all' }}
         run: node pipeline/get_nba_props_br.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
 
       - name: Rodar modelo props BR (NBA)
         if: ${{ github.event.inputs.sport == 'nba_br' || github.event.inputs.sport == 'all' }}
@@ -137,6 +139,8 @@ jobs:
       - name: Atualizar props MLB
         if: ${{ github.event.inputs.sport == 'mlb' || github.event.inputs.sport == 'all' }}
         run: node pipeline/get_mlb_props.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
 
       - name: Rodar modelo props MLB
         if: ${{ github.event.inputs.sport == 'mlb' || github.event.inputs.sport == 'all' }}
@@ -164,6 +168,8 @@ jobs:
       - name: Buscar props NHL
         if: ${{ github.event.inputs.sport == 'nhl' || github.event.inputs.sport == 'all' }}
         run: node pipeline/get_nhl_props.js
+        env:
+          ARCADIA_API_KEY: ${{ secrets.ARCADIA_API_KEY }}
 
       - name: Rodar modelo NHL
         if: ${{ github.event.inputs.sport == 'nhl' || github.event.inputs.sport == 'all' }}

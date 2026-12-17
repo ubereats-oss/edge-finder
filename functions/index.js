@@ -16,6 +16,7 @@ const budgetAlerts = require('./budget_alerts');
 const marketIntegrity = require('./market_integrity');
 const observationPolicy = require('./observation_policy');
 const nbaPropsObservation = require('./nba_props_observation');
+const geminiEvaluation = require('./gemini_evaluation');
 
 initializeApp();
 const db = getFirestore();
@@ -31,6 +32,25 @@ const GH_DISPATCH_TOKEN = defineSecret('GH_DISPATCH_TOKEN');
 const TELEGRAM_BOT_TOKEN = defineSecret('TELEGRAM_BOT_TOKEN');
 const TELEGRAM_CHAT_ID = defineSecret('TELEGRAM_CHAT_ID');
 const THE_ODDS_API_KEYS = defineSecret('THE_ODDS_API_KEYS');
+
+const GEMINI_API_KEY = defineSecret('GEMINI_API_KEY');
+
+exports.evaluateEdgeWithGemini = onRequest({
+  region: 'southamerica-east1',
+  cors: [
+    'https://odds-app-edge.web.app',
+    'https://odds-app-edge.firebaseapp.com',
+    /^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/,
+  ],
+  maxInstances: 1,
+  concurrency: 1,
+  timeoutSeconds: 55,
+  secrets: [GEMINI_API_KEY],
+}, (req, res) => geminiEvaluation.evaluateEdgeWithGemini(req, res, {
+  verifyIdToken: token => getAuth().verifyIdToken(token, true),
+  ownerEmail: 'sallesconsultant@gmail.com',
+  readKey: () => GEMINI_API_KEY.value(),
+}));
 
 // ── Tabelas de calibração ─────────────────────────────────────────────────────
 const CALIB_TABLES = {

@@ -4,7 +4,6 @@ import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
 import '../screens/bet_planner_screen.dart';
 import '../services/edge_evaluator_service.dart';
-import '../services/prefs_service.dart';
 import '../utils/file_saver.dart';
 
 class EdgeEvaluationSheet extends StatefulWidget {
@@ -43,19 +42,14 @@ class _EdgeEvaluationSheetState extends State<EdgeEvaluationSheet>
   }
 
   Future<void> _loadGemini() async {
-    final key = PrefsService.getGeminiKey();
-    if (key.isEmpty) {
-      setState(() => _geminiError =
-          'Chave Gemini não configurada.\nAcesse Configurações para adicionar.');
-      return;
-    }
+    if (_geminiLoading) return;
     setState(() {
       _geminiLoading = true;
       _geminiError = null;
     });
     try {
       final ranked = await EdgeEvaluatorService.rankWithGemini(
-          widget.props, key, widget.sport);
+          widget.props, widget.sport);
       if (!mounted) return;
       setState(() => _geminiRanked = ranked);
     } catch (e) {
