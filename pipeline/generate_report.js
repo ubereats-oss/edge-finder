@@ -37,12 +37,10 @@ function loadAllEntries() {
 }
 
 async function loadBets() {
-  if (process.env.FIREBASE_SERVICE_ACCOUNT) {
+  if (require('./firebase_identity').hasCredentials()) {
     const admin = require('firebase-admin');
     if (!admin.apps.length) {
-      admin.initializeApp({
-        credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)),
-      });
+      admin.initializeApp(require('./firebase_identity').options(admin));
     }
     const snap = await admin.firestore().collection('bets').get();
     const bets = [];

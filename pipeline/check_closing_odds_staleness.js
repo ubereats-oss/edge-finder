@@ -109,10 +109,9 @@ function isBetanoScheduledHeartbeatStale(lastSuccessAt, now = Date.now()) {
 }
 
 async function betanoHeartbeat() {
-  if (!process.env.FIREBASE_SERVICE_ACCOUNT) throw new Error('FIREBASE_SERVICE_ACCOUNT ausente.');
+  if (!require('./firebase_identity').hasCredentials()) throw new Error('FIREBASE_SERVICE_ACCOUNT ausente.');
   const admin = require('firebase-admin');
-  const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
-  if (!admin.apps.length) admin.initializeApp({ credential: admin.credential.cert(serviceAccount) });
+  if (!admin.apps.length) admin.initializeApp(require('./firebase_identity').options(admin));
   const snapshot = await admin.firestore().collection('local_bookmaker_status').doc('betano').get();
   return snapshot.exists ? snapshot.data() : {};
 }

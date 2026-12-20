@@ -15,9 +15,7 @@ async function main() {
       commenceTime: e.commenceTime, market: e.market, resolutionStatus: e.resolutionStatus,
       hasModelProb: e.hasModelProb ?? true, validForCalibration: e.validForCalibration ?? true,
       closingOddsStatus: 'pendente', published: e.published === true }));
-  if (!admin.apps.length) admin.initializeApp({
-    credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)),
-  });
+  if (!admin.apps.length) admin.initializeApp(require('./firebase_identity').options(admin));
   const evidence = budget.nflClosingReserve(entries);
   const db = admin.firestore();
   await db.collection('system').doc('nflClosingReserve').set({

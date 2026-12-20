@@ -4,12 +4,9 @@ const path = require('path');
 const admin = require('firebase-admin');
 const ledger = require('./model_ledger');
 
-const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
 
 if (!admin.apps.length) {
-  admin.initializeApp({
-    credential: admin.credential.cert(serviceAccount),
-  });
+  admin.initializeApp(require('./firebase_identity').options(admin));
 }
 
 const db = admin.firestore();

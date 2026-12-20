@@ -36,12 +36,12 @@ function ci95(values) {
 }
 
 async function loadChecks() {
-  if (!process.env.FIREBASE_SERVICE_ACCOUNT) {
+  if (!require('./firebase_identity').hasCredentials()) {
     console.log('FIREBASE_SERVICE_ACCOUNT ausente — relatório de valor PT ficará vazio.');
     return [];
   }
   if (!admin.apps.length) {
-    admin.initializeApp({ credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)) });
+    admin.initializeApp(require('./firebase_identity').options(admin));
   }
   const db = admin.firestore();
   const snap = await db.collection('odds_checks').get();
