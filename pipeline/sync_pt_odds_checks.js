@@ -16,21 +16,19 @@
 // mas antes de marcar o documento como sincronizado.
 //
 // Uso: node pipeline/sync_pt_odds_checks.js
-// Precisa de FIREBASE_SERVICE_ACCOUNT no ambiente.
+// Localmente, usa o login ADC.
 
 const admin = require('firebase-admin');
 const ledger = require('./model_ledger');
 const riskConfig = require('./risk_config');
 
-if (!process.env.FIREBASE_SERVICE_ACCOUNT) {
+if (!require('./firebase_identity').hasCredentials()) {
   console.log('FIREBASE_SERVICE_ACCOUNT ausente — pulando sincronização de conferências de odds PT.');
   process.exit(0);
 }
 
 if (!admin.apps.length) {
-  admin.initializeApp({
-    credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)),
-  });
+  admin.initializeApp(require('./firebase_identity').options(admin));
 }
 const db = admin.firestore();
 

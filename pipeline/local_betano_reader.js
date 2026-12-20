@@ -114,10 +114,8 @@ function summarizeNetworkProcesses(samples) {
 }
 
 function database() {
-  if (!process.env.FIREBASE_SERVICE_ACCOUNT) throw new Error('FIREBASE_SERVICE_ACCOUNT ausente.');
-  if (!admin.apps.length) admin.initializeApp({
-    credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)),
-  });
+  if (!require('./firebase_identity').hasCredentials()) throw new Error('FIREBASE_SERVICE_ACCOUNT ausente.');
+  if (!admin.apps.length) admin.initializeApp(require('./firebase_identity').options(admin));
   return admin.firestore();
 }
 

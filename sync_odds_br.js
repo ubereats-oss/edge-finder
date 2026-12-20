@@ -4,7 +4,7 @@
  * recalcula edge/Kelly e atualiza o Firestore.
  *
  * Pré-requisitos:
- *   - FIREBASE_SERVICE_ACCOUNT no .env
+ *   - gcloud auth application-default login
  *   - npm install firebase-admin axios
  *
  * Uso:
@@ -27,9 +27,8 @@ for (const line of fs.readFileSync(path.join(__dirname, '.env'), 'utf-8').split(
 }
 
 const admin = require('firebase-admin');
-const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
 if (!admin.apps.length) {
-  admin.initializeApp({ credential: admin.credential.cert(serviceAccount) });
+  admin.initializeApp(require('./pipeline/firebase_identity').options(admin));
 }
 const db = admin.firestore();
 

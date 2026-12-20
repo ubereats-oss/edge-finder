@@ -85,8 +85,17 @@ async function readReserveEvidence(db, reader = { get: query => query.get() }, p
 function database() {
   const admin = require('firebase-admin');
   if (!admin.apps.length) {
-    if (!process.env.FIREBASE_SERVICE_ACCOUNT) throw new Error('Controle de saldo sem credencial Firebase; chamada bloqueada.');
-    admin.initializeApp({ credential: admin.credential.cert(JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)) });
+    const projectId = 'odds-app-edge';
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      const account = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
+      if (account.project_id !== projectId) throw new Error('Projeto Firebase divergente.');
+      admin.initializeApp({projectId, credential: admin.credential.cert(account)});
+    } else {
+      if (!process.env.K_SERVICE && process.env.GOOGLE_APPLICATION_CREDENTIALS) {
+        throw new Error('Use o login ADC sem arquivo de chave.');
+      }
+      admin.initializeApp({projectId, credential: admin.credential.applicationDefault()});
+    }
   }
   return admin.firestore();
 }
